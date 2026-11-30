@@ -4,7 +4,7 @@ Ein modularer, deutschsprachiger Lernatlas für den Physik- und Astronomieunterr
 
 ## Projektstand
 
-Das Repository enthält das vollständige Starterpaket als ZIP und zusätzlich dessen entpackte, bearbeitbare Projektstruktur unter [`Lernatlas/`](Lernatlas/). Die Checkliste und der Ablauf zum Ergänzen neuer Themen liegen im Repository-Hauptverzeichnis.
+Das Repository enthält das vollständige Starterpaket als ZIP. Entpacke die Datei lokal; die bearbeitbare Projektstruktur liegt danach im Ordner `Lernatlas/`. Die Checkliste und der Ablauf zum Ergänzen neuer Themen liegen im Repository-Hauptverzeichnis.
 
 - [Lehrplan-Themencheckliste 2026/27](03-Lernatlas_Themencheckliste_Lehrplan_2026-27.md)
 - [Workflow: ein Thema ergänzen](02-workflow-add-thema.md)
