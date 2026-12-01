@@ -768,10 +768,10 @@
         "Wirkt eine Kraft auf eine Kontaktfläche, entsteht Druck. Bei gleicher Kraft ist der Druck auf einer kleineren Fläche größer. Druck ist eine eigene physikalische Größe und wird im Themengebiet „Druck und Auftrieb“ ausführlicher behandelt."
       ]
     ],
-    "skizze": "Ein Körper wird von zwei waagerechten Kräften gezogen. Jeder Kraftpfeil beginnt am Punkt A im Schwerpunkt des Körpers. Die Pfeile sind direkt mit F₁, F₂ und F₍ges₎ beschriftet; eine Legende darunter nennt die Werte und den Angriffspunkt.",
-    "animation": "Stelle Stärke und Richtung von F₂ ein. Beobachte, wie die Kraftpfeile alle am markierten Punkt A im Schwerpunkt beginnen und wie sich die resultierende Kraft beim Anwachsen von 0 N auf den gewählten Wert verändert.",
+    "skizze": "Oben wirken F₁ und F₂ am Punkt A im Schwerpunkt desselben Körpers. Darunter ist die resultierende Kraft F₍ges₎ am Schwerpunkt dargestellt. Die Pfeile tragen nur Formelzeichen; ihre Werte stehen in der Legende.",
+    "animation": "Stelle Stärke und Richtung von F₂ ein. Vergleiche oben die beiden am Schwerpunkt angreifenden Kräfte mit der darunter dargestellten resultierenden Kraft.",
     "modell": "kraft",
-    "modellhinweis": "Der Punkt A im Schwerpunkt des Körpers markiert den Angriffspunkt. Alle Kraftpfeile beginnen genau dort. Die Formelzeichen stehen direkt bei den Pfeilen, die Werte in der Legende. Es gibt keine versetzten Angriffspunkte und keine Rollen am Körper. F₁ ist fest 6 N. Während der Animation wächst F₂ von 0 N bis zum eingestellten Wert. Das Modell zeigt nur die Kraftzusammensetzung und berechnet keine Bewegung.",
+    "modellhinweis": "Die obere Skizze zeigt F₁ und F₂ am Punkt A im Schwerpunkt. Die untere Skizze zeigt F₍ges₎ am selben Angriffspunkt. Der Körper wird zur übersichtlichen Darstellung zweimal gezeigt; es gibt keine Rollen und keine parallel versetzten Angriffspunkte. Formelzeichen stehen direkt an den Pfeilen, alle Zahlenwerte in der Legende. F₁ ist fest 6 N. Während der Animation wächst F₂ von 0 N bis zum eingestellten Wert. Das Modell zeigt nur die Kraftzusammensetzung und berechnet keine Bewegung.",
     "protokoll": [
       "Prüfe den Nullpunkt und den Messbereich eines Federkraftmessers. Hänge nacheinander bekannte Massen an und notiere die angezeigte Gewichtskraft. Verwende für die Rechnung g ≈ 10 N/kg.",
       "Miss die Verlängerung einer Feder bei mindestens vier verschiedenen Zugkräften. Überschreite den elastischen Bereich nicht.",

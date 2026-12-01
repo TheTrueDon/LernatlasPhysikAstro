@@ -196,52 +196,54 @@ const models = {
     choices:[{label:'Richtung von F₂',initial:'entgegen',options:[['gleich','in dieselbe Richtung'],['entgegen','entgegen der Richtung von F₁']]}],
     draw(ctx,w,h,p,f2max,direction='entgegen') {
       const f1=6, f2=f2max*p, sign=direction==='gleich'?1:-1, resultant=f1+sign*f2;
-      const origin=w*.38, cy=h*.39;
-      const scale=Math.max(0,Math.min(16,(origin-30)/10,(w-28-origin)/16));
+      const origin=w*.35, y1=h*.28, y2=h*.65;
+      const scale=Math.max(0,Math.min(18,(origin-26)/10,(w-26-origin)/16));
 
-      // Körper mit markiertem Schwerpunkt A; keine Rollenzeichnung.
-      ctx.fillStyle='#d9ebe5';ctx.strokeStyle=colors.teal;ctx.lineWidth=2;
-      ctx.fillRect(origin-27,cy-21,54,42);ctx.strokeRect(origin-27,cy-21,54,42);
-      label(ctx,'Körper',origin-23,cy-31);
-      line(ctx,18,cy+23,w-18,cy+23,'#9badaa');
-
-      const x1=origin+f1*scale, x2=origin+sign*f2*scale, xg=origin+resultant*scale;
-      // Alle Pfeile starten exakt am Angriffspunkt A. Köpfe werden zuletzt
-      // nachgezeichnet, damit sich überlagernde Vektoren erkennbar bleiben.
-      if(Math.abs(resultant)>.04) arrow(ctx,origin,cy,xg,cy,colors.teal,8,2);
-      arrow(ctx,origin,cy,x1,cy,colors.blue,8,1.8);
-      if(f2>.04) arrow(ctx,origin,cy,x2,cy,colors.orange,8,1.8,[5,3]);
-      const redrawHead=(end,color)=>{
-        const angle=end>=origin?0:Math.PI, wing=.48, head=8;
-        line(ctx,end,cy,end-head*Math.cos(angle-wing),cy-head*Math.sin(angle-wing),color);
-        line(ctx,end,cy,end-head*Math.cos(angle+wing),cy-head*Math.sin(angle+wing),color);
+      const drawBody=(y)=>{
+        ctx.fillStyle='#d9ebe5';ctx.strokeStyle=colors.teal;ctx.lineWidth=2;
+        ctx.fillRect(origin-18,y-14,36,28);ctx.strokeRect(origin-18,y-14,36,28);
+        line(ctx,origin-25,y+16,origin+25,y+16,'#9badaa');
+        ctx.beginPath();ctx.arc(origin,y,5,0,tau);
+        ctx.fillStyle='#fff';ctx.fill();ctx.strokeStyle=colors.ink;ctx.lineWidth=1.5;ctx.stroke();
+        circle(ctx,origin,y,2.4,colors.ink);
+        label(ctx,'A',origin+7,y-6,colors.ink);
       };
-      if(Math.abs(resultant)>.04) redrawHead(xg,colors.teal);
-      redrawHead(x1,colors.blue);
-      if(f2>.04) redrawHead(x2,colors.orange);
 
-      // Punkt A mit weißem Rand hebt sich auch im Körper klar ab.
-      ctx.beginPath();ctx.arc(origin,cy,5,0,tau);
-      ctx.fillStyle='#fff';ctx.fill();ctx.strokeStyle=colors.ink;ctx.lineWidth=1.5;ctx.stroke();
-      circle(ctx,origin,cy,2.4,colors.ink);
-      label(ctx,'A',origin+7,cy-6,colors.ink);
+      label(ctx,'Einzelkräfte am Körper',14,y1-27);
+      drawBody(y1);
+      const x1=origin+f1*scale, x2=origin+sign*f2*scale;
+      arrow(ctx,origin,y1,x1,y1,colors.blue,8,1.8);
+      if(f2>.04) arrow(ctx,origin,y1,x2,y1,colors.orange,8,1.8,[5,3]);
+      const redrawHead=(end,y,color)=>{
+        const angle=end>=origin?0:Math.PI, wing=.48, head=8;
+        line(ctx,end,y,end-head*Math.cos(angle-wing),y-head*Math.sin(angle-wing),color);
+        line(ctx,end,y,end-head*Math.cos(angle+wing),y-head*Math.sin(angle+wing),color);
+      };
+      redrawHead(x1,y1,colors.blue);
+      if(f2>.04) redrawHead(x2,y1,colors.orange);
+      label(ctx,'F₁',Math.max(4,Math.min(w-24,x1-14)),y1-15,colors.blue);
+      if(f2>.04) label(ctx,'F₂',Math.max(4,Math.min(w-24,sign>0?x2-14:x2+5)),y1+31,colors.orange);
 
-      // Formelzeichen direkt an den jeweiligen Pfeilspitzen.
-      label(ctx,'F₁',Math.max(4,Math.min(w-25,x1-15)),cy-15,colors.blue);
-      if(f2>.04) label(ctx,'F₂',Math.max(4,Math.min(w-25,sign>0?x2-15:x2+5)),cy+24,colors.orange);
-      if(Math.abs(resultant)>.04) label(ctx,'F₍ges₎',Math.max(4,Math.min(w-48,resultant>0?xg-40:xg+7)),cy-32,colors.teal);
-      else label(ctx,'F₍ges₎ = 0',origin+9,cy-32,colors.teal);
+      label(ctx,'Resultierende Kraft am selben Angriffspunkt',14,y2-27);
+      drawBody(y2);
+      const xg=origin+resultant*scale;
+      if(Math.abs(resultant)>.04) {
+        arrow(ctx,origin,y2,xg,y2,colors.teal,8,2);
+        redrawHead(xg,y2,colors.teal);
+        label(ctx,'F₍ges₎',Math.max(4,Math.min(w-48,resultant>0?xg-38:xg+6)),y2-15,colors.teal);
+      } else {
+        label(ctx,'F₍ges₎ = 0',origin+12,y2-4,colors.teal);
+      }
 
-      // Zahlenwerte stehen gesammelt in der Legende unter der Zeichnung.
       ctx.font='12px system-ui';ctx.fillStyle=colors.ink;
-      ctx.fillText(`Legende: F₁ = 6 N · F₂ = ${german(f2,1)} N · F₍ges₎ = ${german(Math.abs(resultant),1)} N`,12,h-24);
+      ctx.fillText(`Legende: F₁ = 6 N · F₂ = ${german(f2,1)} N · F₍ges₎ = ${german(Math.abs(resultant),1)} N`,12,h-21);
       ctx.fillStyle=colors.muted;
-      ctx.fillText('A = Angriffspunkt im Schwerpunkt',12,h-7);
+      ctx.fillText('A = Angriffspunkt im Schwerpunkt',12,h-5);
       ctx.font='15px system-ui';
 
       const relation=sign>0?'gleichgerichtet':'entgegengesetzt';
       const orientation=resultant===0?'keine resultierende Kraft':resultant>0?'nach rechts':'nach links';
-      return `Legende: F₁ = 6 N nach rechts · F₂ = ${german(f2,1)} N ${relation} · F₍ges₎ = ${german(Math.abs(resultant),1)} N ${orientation}. Alle drei Pfeile greifen im dargestellten Modell am Punkt A im Schwerpunkt an.`;
+      return `Legende: F₁ = 6 N nach rechts · F₂ = ${german(f2,1)} N ${relation} · F₍ges₎ = ${german(Math.abs(resultant),1)} N ${orientation}. Oben sind die Einzelkräfte, darunter die resultierende Kraft dargestellt. Beide Ansichten markieren A im Schwerpunkt.`;
     }
   },
   mond: {
