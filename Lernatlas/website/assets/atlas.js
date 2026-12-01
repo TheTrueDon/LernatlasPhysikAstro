@@ -188,6 +188,34 @@ const models = {
     },
     animate: p => 1 + 5 * p
   },
+  kraft: {
+    label:'Stärke von F₂ am Ende der Animation in N',min:0,max:10,step:.1,initial:4,frame:1,
+    choices:[{label:'Richtung von F₂',initial:'entgegen',options:[['gleich','in dieselbe Richtung'],['entgegen','entgegen der Richtung von F₁']]}],
+    draw(ctx,w,h,p,f2max,direction='entgegen') {
+      const f1=6, f2=f2max*p, sign=direction==='gleich'?1:-1, resultant=f1+sign*f2;
+      const origin=w*.38, cy=h*.50, scale=Math.min(23,(w-116)/22);
+      line(ctx,34,cy,w-20,cy,'#9badaa');
+      ctx.fillStyle='#d9ebe5';ctx.strokeStyle=colors.teal;ctx.lineWidth=2;
+      ctx.fillRect(origin-25,cy-20,50,40);ctx.strokeRect(origin-25,cy-20,50,40);
+      circle(ctx,origin-14,cy+22,5,colors.ink);circle(ctx,origin+14,cy+22,5,colors.ink);
+      label(ctx,'Körper',origin-21,cy-29);
+      arrow(ctx,origin,cy-42,origin+f1*scale,cy-42,colors.blue,8);
+      label(ctx,'F₁ = 6 N',origin+2,cy-53,colors.blue);
+      arrow(ctx,origin,cy+2,origin+sign*f2*scale,cy+2,colors.orange,8);
+      label(ctx,`F₂ = ${german(f2,1)} N`,sign>0?origin+4:Math.max(4,origin-sign*f2*scale-72),cy+26,colors.orange);
+      if(Math.abs(resultant)<.05) {
+        circle(ctx,origin,cy+65,4,colors.teal);
+        label(ctx,'F₍ges₎ = 0 N',origin+12,cy+71,colors.teal);
+      } else {
+        arrow(ctx,origin,cy+65,origin+resultant*scale,cy+65,colors.teal,8);
+        label(ctx,`F₍ges₎ = ${german(Math.abs(resultant),1)} N`,
+          resultant>0?origin+4:Math.max(4,origin+resultant*scale-112),cy+91,colors.teal);
+      }
+      const relation=sign>0?'gleichgerichtet':'entgegengesetzt';
+      const orientation=resultant===0?'keine resultierende Kraft':resultant>0?'nach rechts':'nach links';
+      return `F₁ = 6 N nach rechts · F₂ = ${german(f2,1)} N ${relation} · F₍ges₎ = ${german(Math.abs(resultant),1)} N ${orientation}. Die Richtung der resultierenden Kraft beschreibt die Bewegungsänderung.`;
+    }
+  },
   mond: {
     label:'Bahnwinkel ab Neumond in Grad', min:0, max:360, step:1, initial:90, frame:.25,
     draw(ctx,w,h,t,angle) {
@@ -466,6 +494,15 @@ function mountSimulation(container, model) {
   const [phaseLabel,position]=labeledInput('Animationsfortschritt in %','input',{
     type:'range',min:0,max:100,step:1,value:0
   });
+  const choiceControls=(model.choices||[]).map(choice=>{
+    const [choiceLabel,select]=labeledInput(choice.label,'select',{});
+    for(const [value,text] of choice.options){
+      const option=node('option',text);option.value=value;select.append(option);
+    }
+    select.value=choice.initial;
+    select.addEventListener('change',update);
+    return {label:choiceLabel,select};
+  });
   const reading=node('output',' · '+ german(model.initial));
   parameterLabel.insertBefore(reading,parameter);
   function setPhase(value) {
@@ -505,14 +542,14 @@ function mountSimulation(container, model) {
     stop();
   });
   const controls=node('div','','controls');
-  controls.append(parameterLabel,phaseLabel);
+  controls.append(parameterLabel,phaseLabel,...choiceControls.map(control=>control.label));
   const actions=node('div','','controls');
   actions.append(play,reset);
   container.append(controls,canvas,actions,status);
   fit(canvas,(ctx,w,h)=>{
     painter=()=>{
       ctx.clearRect(0,0,w,h);
-      status.textContent=model.draw(ctx,w,h,phase,Number(parameter.value));
+      status.textContent=model.draw(ctx,w,h,phase,Number(parameter.value),...choiceControls.map(control=>control.select.value));
     };
     painter();
   });

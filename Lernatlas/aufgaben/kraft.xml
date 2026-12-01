@@ -1,2 +1,55 @@
 <?xml version='1.0' encoding='utf-8'?>
-<aufgabenpool thema="kraft" titel="Kraft und Kraftwirkungen" version="1" />
+<aufgabenpool thema="kraft" titel="Kraft und Kraftwirkungen" version="1">
+  <aufgabe id="kraft-01" typ="auswahl" niveau="basis">
+    <frage>Ein ruhender Ball beginnt zu rollen, nachdem er angestoßen wurde. Welche Kraftwirkung wird sichtbar?</frage>
+    <option richtig="ja">Die Kraft hat den Bewegungszustand verändert.</option>
+    <option richtig="nein">Die Kraft hat nur die Masse des Balls vergrößert.</option>
+    <loesung>Die Kraft hat den Bewegungszustand verändert.</loesung>
+  </aufgabe>
+  <aufgabe id="kraft-02" typ="zahl" niveau="basis">
+    <frage>Berechne die Gewichtskraft einer Masse von 0,35 kg. Verwende g = 10 N/kg.</frage>
+    <hinweis>Verwende F_G = m · g und setze die Masse in Kilogramm ein.</hinweis>
+    <ergebnis wert="3.5" toleranz="0.1" einheit="N" />
+    <loesung>F_G = m · g = 0,35 kg · 10 N/kg = 3,5 N.</loesung>
+  </aufgabe>
+  <aufgabe id="kraft-03" typ="auswahl" niveau="basis">
+    <frage>Welche Angaben gehören zur Beschreibung eines Kraftpfeils?</frage>
+    <option richtig="ja">Angriffspunkt, Richtung und Betrag.</option>
+    <option richtig="nein">Nur die Farbe und die Geschwindigkeit des Körpers.</option>
+    <loesung>Angriffspunkt, Richtung und Betrag; die Beschriftung benennt die Kraft.</loesung>
+  </aufgabe>
+  <aufgabe id="kraft-04" typ="zahl" niveau="standard">
+    <frage>Zwei Kräfte von 2,5 N und 3,0 N wirken auf einer Linie in dieselbe Richtung. Berechne den Betrag der resultierenden Kraft.</frage>
+    <hinweis>Gleichgerichtete Kräfte werden addiert.</hinweis>
+    <ergebnis wert="5.5" toleranz="0.1" einheit="N" />
+    <loesung>F_ges = 2,5 N + 3,0 N = 5,5 N.</loesung>
+  </aufgabe>
+  <aufgabe id="kraft-05" typ="zahl" niveau="standard">
+    <frage>Zwei Kräfte wirken auf einer Linie entgegengesetzt: 7 N nach links und 4 N nach rechts. Wie groß ist der Betrag der resultierenden Kraft?</frage>
+    <hinweis>Subtrahiere die kleinere Kraft von der größeren.</hinweis>
+    <ergebnis wert="3" toleranz="0.1" einheit="N" />
+    <loesung>F_ges = 7 N − 4 N = 3 N.</loesung>
+  </aufgabe>
+  <aufgabe id="kraft-06" typ="freitext" niveau="standard">
+    <frage>Ein Wagen fährt nach rechts. Die resultierende Kraft zeigt nach links. Beschreibe die mögliche Bewegungsänderung.</frage>
+    <hinweis>Eine Kraft zeigt nicht immer in die momentane Bewegungsrichtung.</hinweis>
+    <loesung>Die Kraft wirkt der Bewegung entgegen. Der Wagen wird zunächst langsamer. Erst wenn sich die Bewegung weiter ändert, kann er später nach links fahren.</loesung>
+  </aufgabe>
+  <aufgabe id="kraft-07" typ="zahl" niveau="vertiefung">
+    <frage>Eine Feder hat im elastischen Bereich die Federkonstante D = 2 N/cm. Welche Kraft gehört zu einer Verlängerung von 3 cm?</frage>
+    <hinweis>Im elastischen Bereich gilt F = D · s.</hinweis>
+    <ergebnis wert="6" toleranz="0.1" einheit="N" />
+    <loesung>F = D · s = 2 N/cm · 3 cm = 6 N.</loesung>
+  </aufgabe>
+  <aufgabe id="kraft-08" typ="freitext" niveau="standard">
+    <frage>Nenne je ein Beispiel, bei dem Reibung nützlich und störend ist.</frage>
+    <hinweis>Reibung wirkt einer Relativbewegung oder ihrer Entstehung entgegen.</hinweis>
+    <loesung>Nützlich ist Reibung zum Beispiel beim Gehen oder Bremsen. Störend ist sie zum Beispiel durch Erwärmung und Verschleiß in einer Maschine.</loesung>
+  </aufgabe>
+  <aufgabe id="kraft-09" typ="auswahl" niveau="vertiefung">
+    <frage>Dieselbe Kraft wirkt einmal auf eine große und einmal auf eine kleinere Kontaktfläche. Wo ist der Druck größer?</frage>
+    <option richtig="ja">Auf der kleineren Kontaktfläche.</option>
+    <option richtig="nein">Auf der größeren Kontaktfläche.</option>
+    <loesung>Bei gleicher Kraft ist der Druck auf einer kleineren Fläche größer.</loesung>
+  </aufgabe>
+</aufgabenpool>

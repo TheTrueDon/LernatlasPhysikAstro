@@ -731,5 +731,104 @@
         "erklaerung": "Leistung gibt Energieübertragung pro Zeit an. Der Wirkungsgrad vergleicht nutzbare und zugeführte Energie."
       }
     ]
+  },
+  "kraft": {
+    "ziel": "Beschreibe Kraftwirkungen, stelle Kräfte maßstäblich mit Kraftpfeilen dar und bestimme Gewichtskraft und resultierende Kraft in einfachen Situationen.",
+    "heft": [
+      [
+        "Kraftwirkungen",
+        "Kräfte entstehen durch Wechselwirkungen. Sie können einen Körper verformen, schneller oder langsamer machen oder seine Bewegungsrichtung ändern. Eine Kraft kann auch wirken, wenn sich der Körper gerade nicht bewegt."
+      ],
+      [
+        "Kraft und Einheit",
+        "Das Formelzeichen der Kraft ist F. Die Einheit ist Newton (N). Kräfte werden mit einem Federkraftmesser gemessen. Lies den Wert an der Skala ab und notiere immer die Einheit."
+      ],
+      [
+        "Kraftpfeile",
+        "Ein Kraftpfeil zeigt Angriffspunkt, Richtung und Betrag einer Kraft. Die Pfeillänge stellt den Betrag mit einem Maßstab dar, zum Beispiel 1 cm Pfeillänge = 2 N. Beschrifte den Pfeil mit dem Kraftnamen oder Formelzeichen."
+      ],
+      [
+        "Gewichtskraft",
+        "Die Erde zieht Körper an. Diese Kraft heißt Gewichtskraft F_G. Für einfache Rechnungen nahe der Erdoberfläche verwenden wir g ≈ 10 N/kg: F_G = m · g. Die Masse m wird in kg, die Gewichtskraft in N angegeben."
+      ],
+      [
+        "Kräfte auf einer Linie",
+        "Zeigen Kräfte auf derselben Wirkungslinie in die gleiche Richtung, werden ihre Beträge addiert. Zeigen sie entgegengesetzt, werden die Beträge subtrahiert; die resultierende Kraft zeigt in Richtung der größeren Kraft. Eine resultierende Kraft beschreibt die Bewegungsänderung. Sie muss nicht in die momentane Bewegungsrichtung zeigen."
+      ],
+      [
+        "Federkraft und Hookesches Gesetz",
+        "Im elastischen Bereich wächst die Verlängerung s einer Feder proportional zur Zugkraft F. Es gilt F = D · s. D ist die Federkonstante. Bei einer Feder mit D = 2 N/cm erzeugt eine Verlängerung um 3 cm die Kraft 6 N."
+      ],
+      [
+        "Reibung",
+        "Reibung wirkt einer Relativbewegung oder ihrer Entstehung entgegen. Sie kann nützlich sein, etwa beim Gehen oder Bremsen, und störend, etwa wenn sich Maschinenteile erwärmen."
+      ],
+      [
+        "Kraft und Druck",
+        "Wirkt eine Kraft auf eine Kontaktfläche, entsteht Druck. Bei gleicher Kraft ist der Druck auf einer kleineren Fläche größer. Druck ist eine eigene physikalische Größe und wird im Themengebiet „Druck und Auftrieb“ ausführlicher behandelt."
+      ]
+    ],
+    "skizze": "Zwei waagerechte Kräfte greifen an einem Wagen an. Kraftpfeile zeigen Betrag und Richtung; darunter ist die resultierende Kraft mit derselben Maßstabslänge dargestellt.",
+    "animation": "Stelle die Stärke von F₂ ein, wähle gleiche oder entgegengesetzte Richtung und verfolge, wie sich die resultierende Kraft beim Anwachsen von 0 N auf den gewählten Wert verändert.",
+    "modell": "kraft",
+    "modellhinweis": "Die Pfeile sind für die Lesbarkeit parallel versetzt gezeichnet; sie stehen für Kräfte entlang derselben horizontalen Wirkungslinie am Wagen. F₁ ist fest 6 N. Während der Animation wächst F₂ von 0 N bis zum eingestellten Wert. Das Modell zeigt nur die Kraftzusammensetzung und berechnet keine Bewegung.",
+    "protokoll": [
+      "Prüfe den Nullpunkt und den Messbereich eines Federkraftmessers. Hänge nacheinander bekannte Massen an und notiere die angezeigte Gewichtskraft. Verwende für die Rechnung g ≈ 10 N/kg.",
+      "Miss die Verlängerung einer Feder bei mindestens vier verschiedenen Zugkräften. Überschreite den elastischen Bereich nicht.",
+      "Trage Kraft und Verlängerung in eine Tabelle ein. Beschreibe den Zusammenhang und prüfe, ob die Verlängerung im untersuchten Bereich proportional zur Kraft ist.",
+      "Zeichne für eine Situation mit zwei Kräften auf einer Linie die Kraftpfeile und bestimme Betrag und Richtung der resultierenden Kraft."
+    ],
+    "beispiel": {
+      "aufgabe": "Ein Wagen wird waagerecht mit 12 N nach links und 7 N nach rechts gezogen. Bestimme Betrag und Richtung der resultierenden Kraft. Beschreibe, was das über die Bewegungsänderung aussagt.",
+      "loesung": [
+        "Die Kräfte wirken auf derselben Wirkungslinie, aber in entgegengesetzte Richtungen.",
+        "Der Betrag der resultierenden Kraft ist 12 N − 7 N = 5 N.",
+        "Die größere Kraft zeigt nach links. Also wirkt F_ges = 5 N nach links.",
+        "Die resultierende Kraft beschreibt die Bewegungsänderung nach links. Bewegt sich der Wagen bereits nach rechts, wird er dadurch zunächst langsamer; er muss nicht sofort nach links fahren."
+      ]
+    },
+    "diagramm": [
+      {
+        "titel": "Wechselwirkung",
+        "kurz": "Körper üben Kräfte aufeinander aus",
+        "erklaerung": "Eine Kraft beschreibt eine Wechselwirkung. Man gibt an, welcher Körper auf welchen anderen Körper wirkt.",
+        "weiter": "kann eine Bewegung oder Form verändern"
+      },
+      {
+        "titel": "Kraftwirkung",
+        "kurz": "Verformen oder Bewegung ändern",
+        "erklaerung": "Kräfte können Körper verformen sowie Geschwindigkeit oder Bewegungsrichtung ändern. Auch ein ruhender Körper kann Kräfte erfahren.",
+        "weiter": "wird durch Betrag und Richtung beschrieben"
+      },
+      {
+        "titel": "Kraftpfeil",
+        "kurz": "Angriffspunkt, Richtung und Betrag",
+        "erklaerung": "Der Pfeil beginnt am Angriffspunkt. Seine Richtung und maßstäbliche Länge stellen die Kraft dar; die Beschriftung nennt Kraftname und Einheit.",
+        "weiter": "wird mit einem Kraftmesser messbar"
+      },
+      {
+        "titel": "Messen",
+        "kurz": "Federkraftmesser und Einheit Newton",
+        "erklaerung": "Ein Federkraftmesser zeigt eine Kraft in Newton an. Nullpunkt, Messbereich und Ablesung beeinflussen den Messwert.",
+        "weiter": "bestimmt zum Beispiel die Gewichtskraft"
+      },
+      {
+        "titel": "Gewichtskraft",
+        "kurz": "F_G = m · g",
+        "erklaerung": "Die Gewichtskraft ist die Anziehungskraft der Erde auf einen Körper. Mit g ≈ 10 N/kg lässt sich aus der Masse näherungsweise F_G berechnen.",
+        "weiter": "kann mit anderen Kräften zusammenwirken"
+      },
+      {
+        "titel": "Resultierende Kraft",
+        "kurz": "Kräfte auf einer Wirkungslinie addieren oder subtrahieren",
+        "erklaerung": "Gleichgerichtete Kräfte werden addiert. Entgegengesetzte Kräfte werden subtrahiert; die Richtung der größeren Kraft bleibt. Die resultierende Kraft verändert die Bewegung.",
+        "weiter": "wird durch Reibung und Federkräfte ergänzt"
+      },
+      {
+        "titel": "Feder, Reibung und Druck",
+        "kurz": "Kräfte zeigen sich in Verformung und Kontakt",
+        "erklaerung": "Im elastischen Bereich gilt für eine Feder F = D · s. Reibung wirkt einer Relativbewegung entgegen. Auf einer kleineren Kontaktfläche erzeugt dieselbe Kraft einen größeren Druck."
+      }
+    ]
   }
 }

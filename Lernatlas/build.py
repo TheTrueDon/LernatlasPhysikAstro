@@ -125,7 +125,7 @@ def diagram_body(key, module):
 
 for key in modules:
     assert key in topics
-    assert modules[key]["modell"] in {"dichte","mond","wurf","kepler","beobachten","messen","licht","spiegel-linsen","erde","raumfahrt","mechanische-energie"}
+    assert modules[key]["modell"] in {"dichte","mond","wurf","kepler","beobachten","messen","licht","spiegel-linsen","erde","raumfahrt","mechanische-energie","kraft"}
     assert modules[key]["beispiel"]["aufgabe"].strip()
     assert modules[key]["beispiel"]["loesung"]
     assert modules[key]["diagramm"] and all({"titel","kurz","erklaerung"} <= item.keys() for item in modules[key]["diagramm"])

@@ -21,11 +21,11 @@ Diese Datei dient als Fortschrittsliste für Lernmodule und Unterseiten. Abhaken
 
 Die Themen stehen in der Lehrplanfolge; die schulinternen Jahrgangszuordnungen können abweichen.
 
-- [ ] Physik und Astronomie kennenlernen: Phänomene beobachten und beschreiben (`beobachten`)
-- [ ] Experimentieren, Messen und Dokumentieren: Größen, Einheiten, Messunsicherheit (`messen`)
-- [ ] Lichtausbreitung und Bildentstehung (`licht`, `spiegel-linsen`)
-- [ ] Erde, Mond und Raumfahrt (`erde`, `mondphasen`, `raumfahrt`)
-- [ ] Energie, Energieerhaltung und Energieentwertung (`mechanische-energie`; Energieformen, -übertragung, -entwertung und Wirkungsgrad)
+- [x] Physik und Astronomie kennenlernen: Phänomene beobachten und beschreiben (`beobachten`)
+- [x] Experimentieren, Messen und Dokumentieren: Größen, Einheiten, Messunsicherheit (`messen`)
+- [x] Lichtausbreitung und Bildentstehung (`licht`, `spiegel-linsen`)
+- [x] Erde, Mond und Raumfahrt (`erde`, `mondphasen`, `raumfahrt`)
+- [x] Energie, Energieerhaltung und Energieentwertung (`mechanische-energie`; Energieformen, -übertragung, -entwertung und Wirkungsgrad)
 - [ ] Sonnensystem I (`weltbilder`, `planeten`, `kleinkoerper`)
 - [ ] Wärmelehre (`temperatur-waerme`, `aggregatzustaende`)
 - [ ] Elektrizitätslehre (`ladung`, `stromkreis`, `ohm`, `leitung`)
@@ -48,18 +48,18 @@ Die Themen stehen in der Lehrplanfolge; die schulinternen Jahrgangszuordnungen k
 
 **Physik · Themenrahmen 7/8** (Doppeljahrgang; Zuordnung/Reihenfolge schulisch):
 
-- [ ] Kraft und Kraftwirkungen (`kraft`)
+- [x] Kraft und Kraftwirkungen (`kraft`)
 - [ ] Dichte (`dichte`)
 - [ ] Druck und Auftrieb (`druck-auftrieb`)
-- [ ] Arbeit, Leistung und mechanische Energie (`mechanische-energie`)
+- [x] Arbeit, Leistung und mechanische Energie (`mechanische-energie`)
 - [ ] Elektrische Ladung und Wechselwirkung (`ladung`)
 - [ ] Stromkreise und Schaltungen (`stromkreis`)
 - [ ] Spannung, Stromstärke und Widerstand (`ohm`)
 - [ ] Elektrische Leitungsvorgänge (`leitung`)
 - [ ] Temperatur und Wärmeübertragung (`temperatur-waerme`)
 - [ ] Aggregatzustände und Zustandsänderungen (`aggregatzustaende`)
-- [ ] Lichtausbreitung, Schatten und Reflexion (`licht`)
-- [ ] Spiegel, Brechung und Linsen (`spiegel-linsen`)
+- [x] Lichtausbreitung, Schatten und Reflexion (`licht`)
+- [x] Spiegel, Brechung und Linsen (`spiegel-linsen`)
 
 ## 1.3 Übergangsprofil im Starterpaket – Regelschule Klasse 9/10
 
@@ -81,12 +81,12 @@ Die Themen stehen in der Lehrplanfolge; die schulinternen Jahrgangszuordnungen k
 
 **Astronomie · Themenrahmen** (Jahreszuordnung laut Starterpaket als Navigationsvorschlag):
 
-- [ ] Astronomische Beobachtung und Modelle (`beobachten`)
+- [x] Astronomische Beobachtung und Modelle (`beobachten`)
 - [ ] Orientierung am Sternhimmel (`orientierung`)
 - [ ] Historische Weltbilder (`weltbilder`)
-- [ ] Erde als Beobachtungsstandort (`erde`)
-- [ ] Mondphasen (`mondphasen`)
-- [ ] Raumfahrt (`raumfahrt`)
+- [x] Erde als Beobachtungsstandort (`erde`)
+- [x] Mondphasen (`mondphasen`)
+- [x] Raumfahrt (`raumfahrt`)
 - [ ] Planeten und Aufbau des Sonnensystems (`planeten`)
 - [ ] Keplersche Gesetze und Gravitation (`kepler`)
 - [ ] Kleinkörper des Sonnensystems (`kleinkoerper`)
@@ -103,11 +103,11 @@ Die Themen stehen in der Lehrplanfolge; die schulinternen Jahrgangszuordnungen k
 
 Die Themen stehen in der Lehrplanfolge; die schulinternen Jahrgangszuordnungen können abweichen.
 
-- [ ] Phänomene beobachten und beschreiben (`beobachten`)
-- [ ] Experimentieren, Messen und Dokumentieren: Größen, Einheiten, Messunsicherheit (`messen`)
-- [ ] Lichtausbreitung und Bildentstehung (`licht`, `spiegel-linsen`)
-- [ ] Erde, Mond und Raumfahrt (`erde`, `mondphasen`, `raumfahrt`)
-- [ ] Energie, Energieerhaltung und Energieentwertung (`mechanische-energie`; Energieformen, -übertragung, -entwertung und Wirkungsgrad)
+- [x] Phänomene beobachten und beschreiben (`beobachten`)
+- [x] Experimentieren, Messen und Dokumentieren: Größen, Einheiten, Messunsicherheit (`messen`)
+- [x] Lichtausbreitung und Bildentstehung (`licht`, `spiegel-linsen`)
+- [x] Erde, Mond und Raumfahrt (`erde`, `mondphasen`, `raumfahrt`)
+- [x] Energie, Energieerhaltung und Energieentwertung (`mechanische-energie`; Energieformen, -übertragung, -entwertung und Wirkungsgrad)
 - [ ] Sonnensystem I (`weltbilder`, `planeten`, `kleinkoerper`)
 - [ ] Elektrizitätslehre (`ladung`, `stromkreis`, `ohm`, `leitung`)
 - [ ] Wärmelehre (`temperatur-waerme`, `aggregatzustaende`)
@@ -125,18 +125,18 @@ Die Themen stehen in der Lehrplanfolge; die schulinternen Jahrgangszuordnungen k
 
 **Physik · Themenrahmen 7/8** (Doppeljahrgang; Zuordnung/Reihenfolge schulisch):
 
-- [ ] Kraft und Kraftwirkungen (`kraft`)
+- [x] Kraft und Kraftwirkungen (`kraft`)
 - [ ] Dichte (`dichte`)
 - [ ] Druck und Auftrieb (`druck-auftrieb`)
-- [ ] Arbeit, Leistung und mechanische Energie (`mechanische-energie`)
+- [x] Arbeit, Leistung und mechanische Energie (`mechanische-energie`)
 - [ ] Elektrische Ladung und Wechselwirkung (`ladung`)
 - [ ] Stromkreise und Schaltungen (`stromkreis`)
 - [ ] Spannung, Stromstärke und Widerstand (`ohm`)
 - [ ] Elektrische Leitungsvorgänge (`leitung`)
 - [ ] Temperatur und Wärmeübertragung (`temperatur-waerme`)
 - [ ] Aggregatzustände und Zustandsänderungen (`aggregatzustaende`)
-- [ ] Lichtausbreitung, Schatten und Reflexion (`licht`)
-- [ ] Spiegel, Brechung und Linsen (`spiegel-linsen`)
+- [x] Lichtausbreitung, Schatten und Reflexion (`licht`)
+- [x] Spiegel, Brechung und Linsen (`spiegel-linsen`)
 
 ## 2.3 Übergangsprofil im Starterpaket – Gymnasium Klassen 9/10
 
@@ -158,12 +158,12 @@ Die Themen stehen in der Lehrplanfolge; die schulinternen Jahrgangszuordnungen k
 
 **Astronomie · Themenrahmen** (Jahreszuordnung laut Starterpaket als Navigationsvorschlag):
 
-- [ ] Astronomische Beobachtung und Modelle (`beobachten`)
+- [x] Astronomische Beobachtung und Modelle (`beobachten`)
 - [ ] Orientierung am Sternhimmel (`orientierung`)
 - [ ] Historische Weltbilder (`weltbilder`)
-- [ ] Erde als Beobachtungsstandort (`erde`)
-- [ ] Mondphasen (`mondphasen`)
-- [ ] Raumfahrt (`raumfahrt`)
+- [x] Erde als Beobachtungsstandort (`erde`)
+- [x] Mondphasen (`mondphasen`)
+- [x] Raumfahrt (`raumfahrt`)
 - [ ] Planeten und Aufbau des Sonnensystems (`planeten`)
 - [ ] Keplersche Gesetze und Gravitation (`kepler`)
 - [ ] Kleinkörper des Sonnensystems (`kleinkoerper`)
@@ -186,12 +186,12 @@ Die Themen stehen in der Lehrplanfolge; die schulinternen Jahrgangszuordnungen k
 
 **Astronomie · Themenrahmen** (Jahreszuordnung laut Starterpaket als Navigationsvorschlag):
 
-- [ ] Astronomische Beobachtung und Modelle (`beobachten`)
+- [x] Astronomische Beobachtung und Modelle (`beobachten`)
 - [ ] Orientierung am Sternhimmel (`orientierung`)
 - [ ] Historische Weltbilder (`weltbilder`)
-- [ ] Erde als Beobachtungsstandort (`erde`)
-- [ ] Mondphasen (`mondphasen`)
-- [ ] Raumfahrt (`raumfahrt`)
+- [x] Erde als Beobachtungsstandort (`erde`)
+- [x] Mondphasen (`mondphasen`)
+- [x] Raumfahrt (`raumfahrt`)
 - [ ] Planeten und Aufbau des Sonnensystems (`planeten`)
 - [ ] Keplersche Gesetze und Gravitation (`kepler`)
 - [ ] Kleinkörper des Sonnensystems (`kleinkoerper`)
@@ -208,40 +208,40 @@ Diese Übersicht hält den Modulstatus unabhängig von mehrfachen Verlinkungen i
 
 - [ ] `aggregatzustaende` – Aggregatzustände und Zustandsänderungen
 - [ ] `atommodelle` – Atommodelle und Spektren
-- [ ] `beobachten` – Astronomische Methoden und Beobachten
+- [x] `beobachten` – Astronomische Methoden und Beobachten
 - [ ] `bewegungsdiagramme` – Bewegungsgleichungen und Diagramme
 - [ ] `dichte` – Masse, Volumen und Dichte
 - [ ] `druck-auftrieb` – Druck und Auftrieb
 - [ ] `elektrisches-feld` – Elektrische Felder
 - [ ] `elektromagnet` – Elektromagnet und Motor
 - [ ] `elektromagnetische-wellen` – Elektromagnetische Wellen und Spektrum
-- [ ] `erde` – Erde als Beobachtungsstandort
+- [x] `erde` – Erde als Beobachtungsstandort
 - [ ] `galaxien` – Milchstraße und Galaxien
 - [ ] `impuls` – Impuls und Stöße
 - [ ] `induktion` – Induktion und Generator
 - [ ] `kepler` – Keplersche Gesetze und Gravitation
 - [ ] `kleinkoerper` – Kleinkörper des Sonnensystems
 - [ ] `kosmologie` – Entwicklung des Universums
-- [ ] `kraft` – Kraft und Kraftwirkungen
+- [x] `kraft` – Kraft und Kraftwirkungen
 - [ ] `kreisbewegung` – Kreisbewegung
 - [ ] `ladung` – Elektrische Ladung und elektrische Wechselwirkung
 - [ ] `leitung` – Elektrische Leitungsvorgänge
-- [ ] `licht` – Lichtausbreitung, Schatten und Reflexion
+- [x] `licht` – Lichtausbreitung, Schatten und Reflexion
 - [ ] `magnetfeld` – Magnetfelder
-- [ ] `mechanische-energie` – Arbeit, Leistung und mechanische Energie
-- [ ] `messen` – Größen, Einheiten und Messunsicherheit
-- [ ] `mondphasen` – Mondphasen
+- [x] `mechanische-energie` – Arbeit, Leistung und mechanische Energie
+- [x] `messen` – Größen, Einheiten und Messunsicherheit
+- [x] `mondphasen` – Mondphasen
 - [ ] `newton` – Newtonsche Gesetze
 - [ ] `ohm` – Spannung, Stromstärke und Widerstand
 - [ ] `orientierung` – Orientierung am Sternhimmel
 - [ ] `planeten` – Planeten und Aufbau des Sonnensystems
 - [ ] `quantenphysik` – Quantenphysik
 - [ ] `radioaktivitaet` – Radioaktivität
-- [ ] `raumfahrt` – Raumfahrt
+- [x] `raumfahrt` – Raumfahrt
 - [ ] `relativitaet` – Spezielle Relativitätstheorie
 - [ ] `schwingungen` – Mechanische Schwingungen und Wellen
 - [ ] `sonne` – Die Sonne
-- [ ] `spiegel-linsen` – Spiegel, Brechung und Linsen
+- [x] `spiegel-linsen` – Spiegel, Brechung und Linsen
 - [ ] `stehende-wellen` – Stehende Schallwellen
 - [ ] `sternentwicklung` – Sterne und Sternentwicklung
 - [ ] `stromkreis` – Stromkreise und Schaltungen
