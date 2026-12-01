@@ -204,9 +204,17 @@ const models = {
       label(ctx,'Körper',origin-23,cy-30);
 
       const x1=origin+f1*scale, x2=origin+sign*f2*scale, xg=origin+resultant*scale;
+      if(Math.abs(resultant)>.04) arrow(ctx,origin,cy,xg,cy,colors.teal,8,2);
       arrow(ctx,origin,cy,x1,cy,colors.blue,8,1.8);
       if(f2>.04) arrow(ctx,origin,cy,x2,cy,colors.orange,8,1.8,[5,3]);
-      if(Math.abs(resultant)>.04) arrow(ctx,origin,cy,xg,cy,colors.teal,8,2);
+      const redrawHead=(end,color)=>{
+        const angle=end>=origin?0:Math.PI, wing=.48, head=8;
+        line(ctx,end,cy,end-head*Math.cos(angle-wing),cy-head*Math.sin(angle-wing),color);
+        line(ctx,end,cy,end-head*Math.cos(angle+wing),cy-head*Math.sin(angle+wing),color);
+      };
+      if(Math.abs(resultant)>.04) redrawHead(xg,colors.teal);
+      redrawHead(x1,colors.blue);
+      if(f2>.04) redrawHead(x2,colors.orange);
 
       const nearTip=(end,dir)=>Math.max(3,Math.min(w-24,dir>0?end-21:end+5));
       label(ctx,'F₁',nearTip(x1,1),cy-14,colors.blue);
