@@ -745,7 +745,7 @@
       ],
       [
         "Kraftpfeile",
-        "Ein Kraftpfeil zeigt Angriffspunkt, Richtung und Betrag einer Kraft. Die Pfeillänge stellt den Betrag mit einem Maßstab dar, zum Beispiel 1 cm Pfeillänge = 2 N. Beschrifte den Pfeil mit dem Kraftnamen oder Formelzeichen."
+        "Jeder Kraftpfeil beginnt am Angriffspunkt. Wir kennzeichnen ihn mit einem Punkt. Ist kein anderer Angriffspunkt angegeben, zeichnen wir ihn im Schwerpunkt des Körpers; bei symmetrischen Körpern liegt dieser meist in der Mitte. Richtung und maßstäbliche Länge des Pfeils zeigen Richtung und Betrag der Kraft. Die Beschriftung steht direkt am Pfeil. Wird es unübersichtlich, schreiben wir nur das Formelzeichen an den Pfeil und tragen die Zahlenwerte in eine Legende ein."
       ],
       [
         "Gewichtskraft",
@@ -768,10 +768,10 @@
         "Wirkt eine Kraft auf eine Kontaktfläche, entsteht Druck. Bei gleicher Kraft ist der Druck auf einer kleineren Fläche größer. Druck ist eine eigene physikalische Größe und wird im Themengebiet „Druck und Auftrieb“ ausführlicher behandelt."
       ]
     ],
-    "skizze": "Zwei waagerechte Kräfte greifen an einem Wagen an. Kraftpfeile zeigen Betrag und Richtung; darunter ist die resultierende Kraft mit derselben Maßstabslänge dargestellt.",
-    "animation": "Stelle die Stärke von F₂ ein, wähle gleiche oder entgegengesetzte Richtung und verfolge, wie sich die resultierende Kraft beim Anwachsen von 0 N auf den gewählten Wert verändert.",
+    "skizze": "Ein Körper wird von zwei waagerechten Kräften gezogen. Jeder Kraftpfeil beginnt am Punkt A im Schwerpunkt des Körpers. Die Pfeile sind direkt mit F₁, F₂ und F₍ges₎ beschriftet; eine Legende darunter nennt die Werte und den Angriffspunkt.",
+    "animation": "Stelle Stärke und Richtung von F₂ ein. Beobachte, wie die Kraftpfeile alle am markierten Punkt A im Schwerpunkt beginnen und wie sich die resultierende Kraft beim Anwachsen von 0 N auf den gewählten Wert verändert.",
     "modell": "kraft",
-    "modellhinweis": "Die Pfeile sind für die Lesbarkeit parallel versetzt gezeichnet; sie stehen für Kräfte entlang derselben horizontalen Wirkungslinie am Wagen. F₁ ist fest 6 N. Während der Animation wächst F₂ von 0 N bis zum eingestellten Wert. Das Modell zeigt nur die Kraftzusammensetzung und berechnet keine Bewegung.",
+    "modellhinweis": "Der Punkt A im Schwerpunkt des Körpers markiert den Angriffspunkt. Alle Kraftpfeile beginnen genau dort. Die Formelzeichen stehen direkt bei den Pfeilen, die Werte in der Legende. Es gibt keine versetzten Angriffspunkte und keine Rollen am Körper. F₁ ist fest 6 N. Während der Animation wächst F₂ von 0 N bis zum eingestellten Wert. Das Modell zeigt nur die Kraftzusammensetzung und berechnet keine Bewegung.",
     "protokoll": [
       "Prüfe den Nullpunkt und den Messbereich eines Federkraftmessers. Hänge nacheinander bekannte Massen an und notiere die angezeigte Gewichtskraft. Verwende für die Rechnung g ≈ 10 N/kg.",
       "Miss die Verlängerung einer Feder bei mindestens vier verschiedenen Zugkräften. Überschreite den elastischen Bereich nicht.",
@@ -803,7 +803,7 @@
       {
         "titel": "Kraftpfeil",
         "kurz": "Angriffspunkt, Richtung und Betrag",
-        "erklaerung": "Der Pfeil beginnt am Angriffspunkt. Seine Richtung und maßstäbliche Länge stellen die Kraft dar; die Beschriftung nennt Kraftname und Einheit.",
+        "erklaerung": "Jeder Kraftpfeil beginnt am mit einem Punkt markierten Angriffspunkt. Ohne weitere Angabe liegt er im Schwerpunkt des Körpers, bei symmetrischen Körpern meist in der Mitte. Formelzeichen stehen direkt am Pfeil; Werte kommen bei Bedarf in eine Legende.",
         "weiter": "wird mit einem Kraftmesser messbar"
       },
       {
