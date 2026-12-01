@@ -1,0 +1,331 @@
+{
+  "schuljahr": "2026/27",
+  "startmodule": [
+    [
+      "regelschule/7/grundlagen",
+      "dichte"
+    ],
+    [
+      "regelschule/7/erde-mond",
+      "mondphasen"
+    ],
+    [
+      "gymnasium/9/bewegung",
+      "waagerechter-wurf"
+    ],
+    [
+      "gymnasium/10/sonnensystem",
+      "kepler"
+    ]
+  ],
+  "quellen": {
+    "reform": [
+      "ThILLM · Einführung des Doppelfachs ab Klasse 7",
+      "https://www.schulportal-thueringen.de/services/resources/download/public/2082381/2024-06-21_ThuerSchulO_Das_ist_neu.pdf"
+    ],
+    "neu-r": [
+      "Regelschule · Physik und Astronomie, Inhaltsübersicht",
+      "https://lehrplan-labor.de/thueringen/regelschule/physik-und-astronomie"
+    ],
+    "neu-g": [
+      "Gymnasium · Physik und Astronomie, Erprobungsfassung 2026",
+      "https://www.schulportal-thueringen.de/web/guest/media/detail?tspi=20567"
+    ],
+    "alt-r": [
+      "Regelschule · Physik, Lehrplan 2012",
+      "https://www.schulportal-thueringen.de/media/detail?tspi=2279"
+    ],
+    "alt-g": [
+      "Gymnasium · Physik, Lehrplan 2012, Sekundarstufe I",
+      "https://schulportal-thueringen.de/tip/resources/medien/14477?dateiname=Physik_GY_Nov_2012_7_12.pdf"
+    ],
+    "astro-r": [
+      "Regelschule · Astronomie, Lehrplanübersicht",
+      "https://lehrplan-labor.de/thueringen/regelschule/"
+    ],
+    "astro-g": [
+      "Gymnasium · Astronomie, Lehrplan 2012",
+      "https://www.schulportal-thueringen.de/tip/resources/medien/6309?dateiname=gy_lp_as.pdf"
+    ],
+    "oberstufe": [
+      "Gymnasium · Physik, Qualifikationsphase 2024",
+      "https://schulportal-thueringen.de/tip/resources/medien/63792?dateiname=LP_GY_OSt_Physik_final_2024-10-28.pdf"
+    ],
+    "neu-r-amtlich": [
+      "Regelschule · Physik und Astronomie, amtlicher Eintrag",
+      "https://www.schulportal-thueringen.de/web/guest/media/detail?tspi=20539"
+    ]
+  },
+  "profile": {
+    "neu": {
+      "titel": "Physik und Astronomie · Einstieg 2026",
+      "hinweis": "Der Katalog zeigt eine Materialauswahl aus dem neuen Doppelfach. Die Themenkarten sind redaktionell zugeschnitten.",
+      "gruppen": [
+        "grundlagen",
+        "optik",
+        "erde-mond",
+        "mechanik",
+        "sonnensystem",
+        "elektrizitaet",
+        "waerme",
+        "magnetismus"
+      ]
+    },
+    "alt78": {
+      "titel": "Physik · Themenrahmen 7/8",
+      "hinweis": "Der Lehrplan bündelt diese Themen. Die Reihenfolge innerhalb des Doppeljahrgangs ergibt sich aus der schulischen Planung.",
+      "gruppen": [
+        "mechanik",
+        "elektrizitaet",
+        "waerme",
+        "optik"
+      ]
+    },
+    "alt910": {
+      "titel": "Physik · Themenrahmen 9/10",
+      "hinweis": "Gemeinsamer Themenrahmen. In der Regelschule gelten differenzierte Anforderungen für den hauptschul- und realschulbezogenen Bildungsgang.",
+      "gruppen": [
+        "induktion",
+        "bewegung",
+        "radioaktivitaet"
+      ]
+    },
+    "astro": {
+      "titel": "Astronomie · Themenrahmen",
+      "hinweis": "Die Jahreszuordnung ist ein Navigationsvorschlag. Maßgeblich ist, wann die Schule den Astronomiekurs anbietet.",
+      "gruppen": [
+        "astro-methoden",
+        "erde-mond",
+        "sonnensystem",
+        "sterne",
+        "universum"
+      ]
+    },
+    "q": {
+      "titel": "Physik · Qualifikationsphase 11/12",
+      "hinweis": "Inhaltsbereiche für die Qualifikationsphase. Niveau und zeitliche Zuordnung ergeben sich aus Kurs und schulischer Planung.",
+      "gruppen": [
+        "felder",
+        "wellen",
+        "relativitaet",
+        "quanten",
+        "thermodynamik"
+      ]
+    }
+  },
+  "schulformen": {
+    "regelschule": {
+      "titel": "Regelschule",
+      "kurz": "Klassen 7 bis 10",
+      "stufen": {
+        "7": [
+          "neu"
+        ],
+        "8": [
+          "alt78"
+        ],
+        "9": [
+          "alt910"
+        ],
+        "10": [
+          "alt910",
+          "astro"
+        ]
+      }
+    },
+    "gymnasium": {
+      "titel": "Gymnasium",
+      "kurz": "Klassen 7 bis 12",
+      "stufen": {
+        "7": [
+          "neu"
+        ],
+        "8": [
+          "alt78"
+        ],
+        "9": [
+          "alt910",
+          "astro"
+        ],
+        "10": [
+          "alt910",
+          "astro"
+        ],
+        "11": [
+          "q",
+          "astro"
+        ],
+        "12": [
+          "q",
+          "astro"
+        ]
+      }
+    }
+  },
+  "gruppen": {
+    "grundlagen": [
+      "Physikalisches und astronomisches Arbeiten",
+      "physik-astronomie",
+      [
+        "messen",
+        "dichte",
+        "orientierung"
+      ]
+    ],
+    "mechanik": [
+      "Kraft, Druck und Energie",
+      "physik",
+      [
+        "dichte",
+        "kraft",
+        "druck-auftrieb",
+        "mechanische-energie"
+      ]
+    ],
+    "optik": [
+      "Lichtausbreitung und Bildentstehung",
+      "physik",
+      [
+        "licht",
+        "spiegel-linsen"
+      ]
+    ],
+    "erde-mond": [
+      "Erde, Mond und Raumfahrt",
+      "astronomie",
+      [
+        "erde",
+        "mondphasen",
+        "raumfahrt"
+      ]
+    ],
+    "sonnensystem": [
+      "Sonnensystem",
+      "astronomie",
+      [
+        "planeten",
+        "kepler",
+        "kleinkoerper"
+      ]
+    ],
+    "elektrizitaet": [
+      "Elektrizitätslehre",
+      "physik",
+      [
+        "ladung",
+        "stromkreis",
+        "ohm",
+        "leitung"
+      ]
+    ],
+    "waerme": [
+      "Wärmelehre",
+      "physik",
+      [
+        "temperatur-waerme",
+        "aggregatzustaende"
+      ]
+    ],
+    "magnetismus": [
+      "Magnetismus",
+      "physik",
+      [
+        "magnetfeld"
+      ]
+    ],
+    "induktion": [
+      "Elektromagnetische Wechselwirkungen",
+      "physik",
+      [
+        "magnetfeld",
+        "elektromagnet",
+        "induktion",
+        "transformator"
+      ]
+    ],
+    "bewegung": [
+      "Bewegungen, Kräfte und Erhaltungssätze",
+      "physik",
+      [
+        "bewegungsdiagramme",
+        "newton",
+        "waagerechter-wurf",
+        "kreisbewegung",
+        "impuls",
+        "schwingungen"
+      ]
+    ],
+    "radioaktivitaet": [
+      "Radioaktivität",
+      "physik",
+      [
+        "radioaktivitaet"
+      ]
+    ],
+    "astro-methoden": [
+      "Astronomische Beobachtung und Modelle",
+      "astronomie",
+      [
+        "beobachten",
+        "orientierung",
+        "weltbilder"
+      ]
+    ],
+    "sterne": [
+      "Sonne und andere Sterne",
+      "astronomie",
+      [
+        "sonne",
+        "sternentwicklung"
+      ]
+    ],
+    "universum": [
+      "Galaxien und Universum",
+      "astronomie",
+      [
+        "galaxien",
+        "kosmologie"
+      ]
+    ],
+    "felder": [
+      "Elektrische und magnetische Felder",
+      "physik",
+      [
+        "elektrisches-feld",
+        "magnetfeld",
+        "induktion"
+      ]
+    ],
+    "wellen": [
+      "Mechanische und elektromagnetische Schwingungen und Wellen",
+      "physik",
+      [
+        "schwingungen",
+        "stehende-wellen",
+        "elektromagnetische-wellen"
+      ]
+    ],
+    "relativitaet": [
+      "Spezielle Relativitätstheorie",
+      "physik",
+      [
+        "relativitaet"
+      ]
+    ],
+    "quanten": [
+      "Quantenphysik und Materie",
+      "physik",
+      [
+        "quantenphysik",
+        "atommodelle"
+      ]
+    ],
+    "thermodynamik": [
+      "Thermodynamik",
+      "physik",
+      [
+        "thermodynamik"
+      ]
+    ]
+  }
+}

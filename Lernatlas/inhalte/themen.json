@@ -1,0 +1,13 @@
+{
+  "messen":["Größen, Einheiten und Messunsicherheit","physik"],"dichte":["Masse, Volumen und Dichte","physik"],"orientierung":["Orientierung am Sternhimmel","astronomie"],
+  "kraft":["Kraft und Kraftwirkungen","physik"],"druck-auftrieb":["Druck und Auftrieb","physik"],"mechanische-energie":["Arbeit, Leistung und mechanische Energie","physik"],
+  "licht":["Lichtausbreitung, Schatten und Reflexion","physik"],"spiegel-linsen":["Spiegel, Brechung und Linsen","physik"],
+  "erde":["Erde als Beobachtungsstandort","astronomie"],"mondphasen":["Mondphasen","astronomie"],"raumfahrt":["Raumfahrt","astronomie"],
+  "planeten":["Planeten und Aufbau des Sonnensystems","astronomie"],"kepler":["Keplersche Gesetze und Gravitation","astronomie"],"kleinkoerper":["Kleinkörper des Sonnensystems","astronomie"],
+  "ladung":["Elektrische Ladung und elektrische Wechselwirkung","physik"],"stromkreis":["Stromkreise und Schaltungen","physik"],"ohm":["Spannung, Stromstärke und Widerstand","physik"],"leitung":["Elektrische Leitungsvorgänge","physik"],
+  "temperatur-waerme":["Temperatur und Wärmeübertragung","physik"],"aggregatzustaende":["Aggregatzustände und Zustandsänderungen","physik"],
+  "magnetfeld":["Magnetfelder","physik"],"elektromagnet":["Elektromagnet und Motor","physik"],"induktion":["Induktion und Generator","physik"],"transformator":["Transformator und Stromübertragung","physik"],
+  "bewegungsdiagramme":["Bewegungsgleichungen und Diagramme","physik"],"newton":["Newtonsche Gesetze","physik"],"waagerechter-wurf":["Waagerechter Wurf","physik"],"kreisbewegung":["Kreisbewegung","physik"],"impuls":["Impuls und Stöße","physik"],"schwingungen":["Mechanische Schwingungen und Wellen","physik"],"radioaktivitaet":["Radioaktivität","physik"],
+  "beobachten":["Astronomische Methoden und Instrumente","astronomie"],"weltbilder":["Historische Weltbilder","astronomie"],"sonne":["Die Sonne","astronomie"],"sternentwicklung":["Sterne und Sternentwicklung","astronomie"],"galaxien":["Milchstraße und Galaxien","astronomie"],"kosmologie":["Entwicklung des Universums","astronomie"],
+  "elektrisches-feld":["Elektrische Felder","physik"],"stehende-wellen":["Stehende Schallwellen","physik"],"elektromagnetische-wellen":["Elektromagnetische Wellen und Spektrum","physik"],"relativitaet":["Spezielle Relativitätstheorie","physik"],"quantenphysik":["Quantenphysik","physik"],"atommodelle":["Atommodelle und Spektren","physik"],"thermodynamik":["Thermodynamik","physik"]
+}

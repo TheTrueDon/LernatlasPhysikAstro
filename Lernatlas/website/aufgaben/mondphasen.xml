@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<aufgabenpool thema="mondphasen" titel="Mondphasen" version="1">
+  <aufgabe id="mondphasen-01" typ="auswahl" niveau="basis">
+    <frage>Welche Phase folgt auf das erste Viertel?</frage>
+    <option richtig="nein">Neumond</option>
+    <option richtig="nein">Letztes Viertel</option>
+    <option richtig="ja">Vollmond</option>
+    <loesung>Nach dem ersten Viertel nimmt der beleuchtete Anteil weiter zu, bis wir den Vollmond sehen.</loesung>
+  </aufgabe>
+  <aufgabe id="mondphasen-02" typ="zahl" niveau="standard">
+    <frage>Wie viele Tage dauert es ungefähr von Neumond zu Neumond?</frage>
+    <ergebnis wert="29.5" toleranz="0.6" einheit="Tage" />
+    <loesung>Der synodische Monat dauert etwa 29,5 Tage.</loesung>
+  </aufgabe>
+  <aufgabe id="mondphasen-03" typ="freitext" niveau="vertiefung">
+    <frage>Warum gibt es bei Vollmond gewöhnlich keine Mondfinsternis?</frage>
+    <loesung>Die Mondbahn ist gegen die Erdbahnebene geneigt. Meist zieht der Mond bei Vollmond oberhalb oder unterhalb des Erdschattens vorbei.</loesung>
+  </aufgabe>
+</aufgabenpool>

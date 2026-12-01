@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aufgabenpool thema="dichte" titel="Masse, Volumen und Dichte" version="1">
+  <aufgabe id="dichte-01" typ="auswahl" niveau="basis">
+    <frage>Welche Größe wird durch Volumen geteilt, um die Dichte zu bestimmen?</frage>
+    <option richtig="nein">Kraft</option>
+    <option richtig="ja">Masse</option>
+    <loesung>Die Dichte ist der Quotient aus Masse und Volumen.</loesung>
+  </aufgabe>
+  <aufgabe id="dichte-02" typ="zahl" niveau="standard">
+    <frage>Berechne die Dichte eines Körpers mit 27 g Masse und 10 cm³ Volumen.</frage>
+    <hinweis>Verwende ρ = m / V.</hinweis>
+    <ergebnis wert="2.7" toleranz="0.02" einheit="g/cm³"/>
+    <loesung>27 g / 10 cm³ = 2,7 g/cm³.</loesung>
+  </aufgabe>
+  <aufgabe id="dichte-03" typ="freitext" niveau="vertiefung">
+    <frage>Erkläre, warum ein Stück des gleichen homogenen Stoffes auch nach dem Halbieren dieselbe Dichte hat.</frage>
+    <loesung>Masse und Volumen halbieren sich. Ihr Quotient bleibt gleich.</loesung>
+  </aufgabe>
+</aufgabenpool>

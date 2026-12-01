@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<aufgabenpool thema="dichte" titel="Masse, Volumen und Dichte" version="1">
+  <aufgabe id="dichte-01" typ="auswahl" niveau="basis">
+    <frage>Zwei Körper haben gleiches Volumen. Welcher hat die höhere Dichte?</frage>
+    <option richtig="ja">Der Körper mit größerer Masse.</option>
+    <option richtig="nein">Der Körper mit kleinerer Masse.</option>
+    <loesung>Bei gleichem Volumen steigt der Quotient m/V mit der Masse.</loesung>
+  </aufgabe>
+  <aufgabe id="dichte-02" typ="zahl" niveau="standard">
+    <frage>Ein Körper hat die Masse 54 g und das Volumen 20 cm³. Berechne die Dichte.</frage>
+    <ergebnis wert="2.7" toleranz="0.02" einheit="g/cm³" />
+    <loesung>ρ = 54 g / 20 cm³ = 2,7 g/cm³.</loesung>
+  </aufgabe>
+  <aufgabe id="dichte-03" typ="freitext" niveau="vertiefung">
+    <frage>Ein Quader wird bei gleicher Dichte in allen drei Dimensionen doppelt so groß. Wie ändert sich die Masse?</frage>
+    <loesung>Das Volumen verachtfacht sich (2 · 2 · 2). Wegen m = ρ · V verachtfacht sich auch die Masse.</loesung>
+  </aufgabe>
+</aufgabenpool>

@@ -1,0 +1,11 @@
+{
+  "themen-id": {
+    "ziel": "Das fachliche Lernziel.",
+    "heft": [["Begriff", "Erklärung"], ["Rechenbeispiel", "Ansatz und Ergebnis"]],
+    "skizze": "Was zeigt die Skizze?",
+    "animation": "Welche zwei Einstellungen sollen Lernende vergleichen?",
+    "modell": "neues-modell-in-atlas-js",
+    "protokoll": ["Aufbau und Vorgehen", "Daten aufnehmen", "Auswerten"],
+    "diagramm": [["Ausgangsgröße", "Wie wird sie erfasst?"], ["Zusammenhang", "Wie führt er zum Ergebnis?"]]
+  }
+}

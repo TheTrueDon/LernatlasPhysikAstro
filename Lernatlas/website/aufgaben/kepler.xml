@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<aufgabenpool thema="kepler" titel="Keplersche Gesetze und Gravitation" version="1">
+  <aufgabe id="kepler-01" typ="auswahl" niveau="basis">
+    <frage>Wo steht die Sonne nach Keplers erstem Gesetz?</frage>
+    <option richtig="nein">Auf der Ellipsenbahn.</option>
+    <option richtig="nein">Im Schnittpunkt der Ellipsenachsen.</option>
+    <option richtig="ja">In einem Brennpunkt der Ellipse.</option>
+    <loesung>Die Sonne steht in einem Brennpunkt. Beim Kreis als Sonderfall fallen beide Brennpunkte mit dem Mittelpunkt zusammen.</loesung>
+  </aufgabe>
+  <aufgabe id="kepler-02" typ="zahl" niveau="standard">
+    <frage>Eine Bahn um die Sonne hat a = 4 AE. Wie viele Jahre beträgt T näherungsweise, wenn die Erdbahn a = 1 AE und T = 1 Jahr hat?</frage>
+    <ergebnis wert="8" toleranz="0.08" einheit="Jahre" />
+    <loesung>T = 1 Jahr · √(4³) = 8 Jahre.</loesung>
+  </aufgabe>
+  <aufgabe id="kepler-03" typ="freitext" niveau="vertiefung">
+    <frage>Begründe mit dem Flächensatz, warum sich ein Planet in Sonnennähe schneller bewegt.</frage>
+    <loesung>Bei kleinerem Sonnenabstand muss der Planet in derselben Zeit eine längere Bahnstrecke zurücklegen, damit die Verbindungslinie dieselbe Fläche überstreicht.</loesung>
+  </aufgabe>
+</aufgabenpool>

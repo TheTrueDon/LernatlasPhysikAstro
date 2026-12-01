@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<aufgabenpool thema="waagerechter-wurf" titel="Waagerechter Wurf" version="1">
+  <aufgabe id="waagerechter-wurf-01" typ="auswahl" niveau="basis">
+    <frage>Was ändert sich im Modell bei doppelter waagerechter Startgeschwindigkeit und gleicher Höhe?</frage>
+    <option richtig="ja">Die Wurfweite verdoppelt sich.</option>
+    <option richtig="nein">Die Flugzeit verdoppelt sich.</option>
+    <option richtig="nein">Die Flugzeit halbiert sich.</option>
+    <loesung>Die Fallhöhe bestimmt die Flugzeit. Bei gleicher Flugzeit verdoppelt doppeltes v₀ die Weite.</loesung>
+  </aufgabe>
+  <aufgabe id="waagerechter-wurf-02" typ="zahl" niveau="standard">
+    <frage>Berechne die Fallzeit bei h = 1,25 m und g = 9,81 m/s².</frage>
+    <ergebnis wert="0.505" toleranz="0.006" einheit="s" />
+    <loesung>t = √(2h/g) = √(2 · 1,25 m / (9,81 m/s²)) ≈ 0,505 s.</loesung>
+  </aufgabe>
+  <aufgabe id="waagerechter-wurf-03" typ="zahl" niveau="standard">
+    <frage>Berechne aus t = 0,505 s und v₀ = 3,0 m/s die Wurfweite.</frage>
+    <ergebnis wert="1.515" toleranz="0.016" einheit="m" />
+    <loesung>w = v₀ · t = 3,0 m/s · 0,505 s ≈ 1,52 m mit diesen gerundeten Eingaben.</loesung>
+  </aufgabe>
+  <aufgabe id="waagerechter-wurf-04" typ="freitext" niveau="vertiefung">
+    <frage>Wie ändern sich bei konstantem v₀ Flugzeit und Weite, wenn sich die Höhe vervierfacht?</frage>
+    <loesung>Die Flugzeit verdoppelt sich wegen t ∝ √h. Daher verdoppelt sich auch die Weite.</loesung>
+  </aufgabe>
+</aufgabenpool>
