@@ -1,2 +1,31 @@
 <?xml version='1.0' encoding='utf-8'?>
-<aufgabenpool thema="beobachten" titel="Astronomische Methoden und Instrumente" version="1" />
+<aufgabenpool thema="beobachten" titel="Astronomische Methoden und Instrumente" version="1">
+  <aufgabe id="beobachten-01" typ="auswahl" niveau="basis">
+    <frage>Ein Wagen legt in zwei Sekunden etwa 1,0 m zurück. Welche Aussage ist eine Beobachtung und keine Erklärung?</frage>
+    <option richtig="ja">Der Wagen legt in zwei Sekunden etwa 1,0 m zurück.</option>
+    <option richtig="nein">Der Wagen wird durch Reibung abgebremst.</option>
+    <loesung>Die erste Aussage beschreibt die beobachtete Bewegung. Die zweite deutet eine mögliche Ursache.</loesung>
+  </aufgabe>
+  <aufgabe id="beobachten-02" typ="auswahl" niveau="basis">
+    <frage>Welche Angabe gehört in ein astronomisches Beobachtungsprotokoll?</frage>
+    <option richtig="ja">Datum und Uhrzeit</option>
+    <option richtig="nein">Lieblingsfarbe</option>
+    <loesung>Zeit und Datum machen eine Beobachtung nachvollziehbar.</loesung>
+  </aufgabe>
+  <aufgabe id="beobachten-03" typ="freitext" niveau="standard">
+    <frage>Nenne zwei Bedingungen, die du zusätzlich zum beobachteten Objekt dokumentierst.</frage>
+    <hinweis>Eine vollständige Dokumentation ermöglicht Vergleiche.</hinweis>
+    <loesung>Zum Beispiel Beobachtungsort, Wetter, Uhrzeit oder verwendetes Instrument.</loesung>
+  </aufgabe>
+  <aufgabe id="beobachten-04" typ="auswahl" niveau="standard">
+    <frage>Welche Sicherheitsregel gilt bei der Sonnenbeobachtung mit einem Fernrohr?</frage>
+    <option richtig="ja">Nur mit einem zugelassenen, sicher befestigten Filter vor der Öffnung beobachten.</option>
+    <option richtig="nein">Eine Sonnenbrille vor das Okular halten.</option>
+    <loesung>Ein Filter am Okular oder eine Sonnenbrille schützt das Auge nicht ausreichend.</loesung>
+  </aufgabe>
+  <aufgabe id="beobachten-05" typ="freitext" niveau="vertiefung">
+    <frage>Ein heller Punkt am Abendhimmel bewegt sich scheinbar. Erkläre, warum du die Beobachtung und ihre Deutung zunächst getrennt notierst.</frage>
+    <hinweis>So lässt sich später prüfen, welche Erklärung zu den Beobachtungen passt.</hinweis>
+    <loesung>Die Beobachtung hält fest, was und wann gesehen wurde. Eine Deutung nutzt ein Modell, zum Beispiel die Erdrotation oder die Bewegung eines Himmelsobjekts.</loesung>
+  </aufgabe>
+</aufgabenpool>

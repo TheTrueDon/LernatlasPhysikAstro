@@ -1,2 +1,37 @@
 <?xml version='1.0' encoding='utf-8'?>
-<aufgabenpool thema="mechanische-energie" titel="Arbeit, Leistung und mechanische Energie" version="1" />
+<aufgabenpool thema="mechanische-energie" titel="Arbeit, Leistung und mechanische Energie" version="1">
+  <aufgabe id="mechanische-energie-01" typ="zahl" niveau="basis">
+    <frage>Eine Kraft von 20 N verschiebt einen Körper parallel zur Kraft um 3 m. Wie groß ist die Arbeit?</frage>
+    <hinweis>Notiere zuerst Formel und Ansatz mit Einheit.</hinweis>
+    <ergebnis wert="60" toleranz="0.1" einheit="J" />
+    <loesung>W = F · s = 20 N · 3 m = 60 J.</loesung>
+  </aufgabe>
+  <aufgabe id="mechanische-energie-02" typ="zahl" niveau="basis">
+    <frage>Welche Lageenergie besitzt eine Masse von 2 kg in 1,5 m Höhe? Verwende g = 10 N/kg.</frage>
+    <hinweis>Notiere zuerst Formel und Ansatz mit Einheit.</hinweis>
+    <ergebnis wert="30" toleranz="0.1" einheit="J" />
+    <loesung>Eₚ = m · g · h = 2 kg · 10 N/kg · 1,5 m = 30 J.</loesung>
+  </aufgabe>
+  <aufgabe id="mechanische-energie-03" typ="auswahl" niveau="standard">
+    <frage>Was geschieht mit mechanischer Energie, wenn ein Wagen durch Reibung langsamer wird?</frage>
+    <option richtig="ja">Ein Teil wird unter anderem in innere Energie und Schall übertragen.</option>
+    <option richtig="nein">Energie wird vernichtet.</option>
+    <loesung>Die Gesamtenergie bleibt erhalten; ihre Verteilung auf Energieformen ändert sich.</loesung>
+  </aufgabe>
+  <aufgabe id="mechanische-energie-04" typ="zahl" niveau="standard">
+    <frage>60 J Arbeit werden in 2 s verrichtet. Wie groß ist die mittlere Leistung?</frage>
+    <hinweis>Notiere zuerst Formel und Ansatz mit Einheit.</hinweis>
+    <ergebnis wert="30" toleranz="0.1" einheit="W" />
+    <loesung>P = W/t = 60 J / 2 s = 30 W.</loesung>
+  </aufgabe>
+  <aufgabe id="mechanische-energie-05" typ="freitext" niveau="standard">
+    <frage>Was bedeutet ein Wirkungsgrad von 40 %?</frage>
+    <hinweis>Der Wirkungsgrad vergleicht nutzbare mit zugeführter Energie.</hinweis>
+    <loesung>40 % der zugeführten Energie werden als nutzbare Energie abgegeben; der übrige Anteil wird in andere Energieformen übertragen.</loesung>
+  </aufgabe>
+  <aufgabe id="mechanische-energie-06" typ="freitext" niveau="vertiefung">
+    <frage>Ein Wagen rollt eine Rampe ohne zusätzlichen Schubs hinab. Beschreibe die Energieumwandlungen und nenne eine Ursache dafür, dass am Ende weniger Bewegungsenergie als anfängliche Lageenergie gemessen werden kann.</frage>
+    <hinweis>Die Gesamtenergie bleibt erhalten, auch wenn nicht die gesamte Energie als Bewegungsenergie vorliegt.</hinweis>
+    <loesung>Lageenergie wird in Bewegungsenergie umgewandelt. Reibung, Verformung und Luftwiderstand übertragen einen Teil in innere Energie und Schall.</loesung>
+  </aufgabe>
+</aufgabenpool>

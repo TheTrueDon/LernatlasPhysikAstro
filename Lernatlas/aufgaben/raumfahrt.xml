@@ -1,2 +1,30 @@
 <?xml version='1.0' encoding='utf-8'?>
-<aufgabenpool thema="raumfahrt" titel="Raumfahrt" version="1" />
+<aufgabenpool thema="raumfahrt" titel="Raumfahrt" version="1">
+  <aufgabe id="raumfahrt-01" typ="auswahl" niveau="basis">
+    <frage>Warum kann eine Rakete auch im luftleeren Weltraum beschleunigen?</frage>
+    <option richtig="ja">Sie stößt Gase nach hinten aus und erhält dadurch eine Gegenkraft nach vorn.</option>
+    <option richtig="nein">Sie drückt sich an der Luft ab.</option>
+    <loesung>Für den Rückstoß braucht die Rakete keine umgebende Luft.</loesung>
+  </aufgabe>
+  <aufgabe id="raumfahrt-02" typ="auswahl" niveau="basis">
+    <frage>Welche Kraft hält einen Satelliten auf einer Erdumlaufbahn?</frage>
+    <option richtig="ja">Die Gravitationskraft der Erde.</option>
+    <option richtig="nein">Keine Kraft; im Orbit gibt es keine Gravitation.</option>
+    <loesung>Die Gravitation ist auch im Orbit vorhanden und krümmt die Bahn.</loesung>
+  </aufgabe>
+  <aufgabe id="raumfahrt-03" typ="freitext" niveau="standard">
+    <frage>Erkläre, warum ein Satellit auf seiner Umlaufbahn nicht sofort auf die Erde fällt.</frage>
+    <hinweis>Eine Umlaufbahn ist ein dauernder freier Fall um die Erde.</hinweis>
+    <loesung>Er fällt ständig zur Erde, bewegt sich aber gleichzeitig schnell seitwärts und verfehlt so immer wieder die Erdoberfläche.</loesung>
+  </aufgabe>
+  <aufgabe id="raumfahrt-04" typ="freitext" niveau="standard">
+    <frage>Nenne, in welche Richtung die Gravitationskraft auf einen Satelliten zeigt.</frage>
+    <hinweis>Die Kraftwirkung ist radial nach innen gerichtet.</hinweis>
+    <loesung>Zum Erdmittelpunkt.</loesung>
+  </aufgabe>
+  <aufgabe id="raumfahrt-05" typ="freitext" niveau="vertiefung">
+    <frage>Ein Satellit bewegt sich ohne weiteren Schub weiter. Warum ändert sich seine Bewegungsrichtung trotzdem?</frage>
+    <hinweis>Eine Kraft kann die Richtung der Geschwindigkeit ändern, auch wenn sie nicht in Bewegungsrichtung wirkt.</hinweis>
+    <loesung>Die Gravitationskraft wirkt weiterhin auf ihn und ändert seine Bewegungsrichtung fortlaufend.</loesung>
+  </aufgabe>
+</aufgabenpool>

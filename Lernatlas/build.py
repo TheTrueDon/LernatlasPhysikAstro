@@ -88,27 +88,47 @@ def topic_card(prefix, key):
 
 def module_body(key, module):
     heft = ''.join(f'<h3>{esc(title)}</h3>{paragraph(body)}' for title, body in module["heft"])
-    blocks = ''.join(f'<details><summary>{esc(title)}</summary>{paragraph(body)}</details>'
-                     for title, body in module["diagramm"])
     protocol = ''.join(f'<li>{esc(step)}</li>' for step in module["protokoll"])
+    example = module["beispiel"]
+    solution = ''.join(f'<li>{esc(step)}</li>' for step in example["loesung"])
     shortcuts = ''.join(link("#" + anchor, label) for anchor, label in (
         ("heft","Hefteintrag"),("skizze","Skizze"),("animation","Animation"),
-        ("protokoll","Protokoll"),("lernzettel","Lernzettel")))
+        ("protokoll","Protokoll"),("beispiel","Beispielaufgabe"),("lernzettel","Lernzettel")))
     return f'''<nav class="jump" aria-label="Abschnitte des Lernmoduls">{shortcuts}
     {link(f"../teste-dich/{key}.html","Teste dich")}</nav>
     <section id="heft"><h2>Hefteintrag</h2>{heft}</section>
     <section id="skizze"><h2>Skizze</h2>{paragraph(module["skizze"])}
     <canvas class="sketch" data-model="{module["modell"]}" role="img" aria-label="{esc(module["skizze"])}"></canvas></section>
     <section id="animation"><h2>Animation</h2>{paragraph(module["animation"])}
-    <div class="sim" data-model="{module["modell"]}"></div></section>
+    <div class="sim" data-model="{module["modell"]}"></div>{paragraph(module["modellhinweis"])}</section>
     <section id="protokoll"><h2>Protokoll</h2><ol>{protocol}</ol>
     <div class="protocol" data-key="{key}"></div></section>
+    <section id="beispiel"><h2>Beispielaufgabe mit Musterlösung</h2>
+    {paragraph(example["aufgabe"])}<details class="solution"><summary>Musterlösung ansehen</summary><ol>{solution}</ol></details></section>
     <section id="lernzettel"><h2>Lernzettel · Sachstrukturdiagramm</h2>
-    <div class="concepts">{blocks}</div></section>'''
+    <p>Die Zusammenhänge sind zusätzlich auf einer eigenen Seite angeordnet und lassen sich dort einzeln aufklappen.</p>
+    <p>{link(f"../sachstrukturdiagramme/{key}.html", "Sachstrukturdiagramm öffnen")}</p></section>'''
+
+def diagram_body(key, module):
+    nodes = []
+    for index, item in enumerate(module["diagramm"]):
+        style = " core" if index == len(module["diagramm"]) // 2 else ""
+        nodes.append(f'''<details class="concept-node{style}">
+        <summary><strong>{esc(item["titel"])}</strong><small>{esc(item["kurz"])}</small></summary>
+        {paragraph(item["erklaerung"])}</details>''')
+        if item.get("weiter"):
+            nodes.append(f'<div class="edge" aria-label="{esc(item["weiter"])}"><span>{esc(item["weiter"])}</span></div>')
+    return f'''<section><div class="diagram-controls"><p>Klicke auf einen Kasten, um die Erklärung zu öffnen.</p>
+    <button class="secondary" type="button" data-diagram-toggle="{key}" aria-controls="diagramm-{key}" hidden>Alle Erklärungen öffnen</button></div>
+    <div id="diagramm-{key}" class="map-flow" aria-label="Sachstrukturdiagramm zu {esc(topics[key][0])}">{''.join(nodes)}</div>
+    <p class="muted">{link(f"../themen/{key}.html", "Zur Themenseite")}</p></section>'''
 
 for key in modules:
     assert key in topics
-    assert modules[key]["modell"] in {"dichte","mond","wurf","kepler"}
+    assert modules[key]["modell"] in {"dichte","mond","wurf","kepler","beobachten","messen","licht","spiegel-linsen","erde","raumfahrt","mechanische-energie"}
+    assert modules[key]["beispiel"]["aufgabe"].strip()
+    assert modules[key]["beispiel"]["loesung"]
+    assert modules[key]["diagramm"] and all({"titel","kurz","erklaerung"} <= item.keys() for item in modules[key]["diagramm"])
 for key in topics:
     assert re.fullmatch("[a-z0-9-]+", key), f"Ungültige Themen-ID: {key}"
     read_pool(key)
@@ -179,6 +199,13 @@ for school, info in schools.items():
                         description = "Themenübersicht"
                     page(f"{group_prefix}/themen/{key}.html", title_topic, description,
                          body, group_crumb, f"{name} · Klasse {grade} · {subjects[subject_topic]}")
+                    if key in modules:
+                        page(f"{group_prefix}/sachstrukturdiagramme/{key}.html",
+                             "Sachstrukturdiagramm · " + title_topic,
+                             "Lernzettel mit aufklappbaren Erklärungen zu den fachlichen Zusammenhängen.",
+                             diagram_body(key, modules[key]),
+                             group_crumb + [(f"{group_prefix}/themen/{key}.html", title_topic)],
+                             f"{name} · Klasse {grade} · {subjects[subject_topic]}")
                 page(f"{group_prefix}/teste-dich/index.html", "Teste dich · " + title,
                      "Der Test bündelt die verfügbaren Aufgaben aus diesem Themengebiet.",
                      '<section><div class="quiz" data-pool></div>' + ''.join(xml_blocks) + '</section>', group_crumb)

@@ -38,8 +38,24 @@ details p{margin:.35rem 0 0}
 .concepts{width:min(100%,39rem);margin:1rem auto}
 .concepts details{background:var(--wash);text-align:left;position:relative;margin:1.2rem 0}
 .concepts details + details::before{content:"↓";position:absolute;top:-1.23rem;left:50%;line-height:1.2;color:var(--teal)}
+.diagram-controls{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem 1rem;margin-bottom:1.2rem}
+.diagram-controls p{margin:0;color:var(--muted)}
+.map-flow{width:min(100%,42rem);margin:1rem auto}
+.concept-node{background:#fff;text-align:left;position:relative}
+.concept-node summary{padding:.75rem clamp(.52rem,2vw,1.1rem);overflow-wrap:break-word}
+.concept-node summary small{display:block;color:var(--muted);padding-left:1rem;font-size:.86em;font-weight:400}
+.concept-node p{border-top:1px solid var(--line);margin:0;padding:.65rem .85rem;font-size:.94em}
+.concept-node.core{background:var(--wash);border-color:#76a29b}
+.edge{min-height:2.55rem;display:grid;justify-items:center;align-content:center;color:#365b55;font-weight:600;font-size:.78rem;text-align:center;line-height:1.15;padding:.22rem 0}
+.edge::after{content:"";height:.55rem;width:.55rem;border-bottom:1.5px solid #71938d;border-right:1.5px solid #71938d;transform:rotate(45deg);margin-top:.14rem}
+.solution{margin-top:.6rem}
+.solution ol{margin:.55rem 0 .2rem;padding-left:1.35rem}
+.solution li{margin:.4rem 0}
+.sim output{font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
+.sim canvas{height:clamp(280px,48vw,410px)}
 fieldset{min-width:0;margin:.8rem 0;border:1px solid var(--line);border-radius:.6rem;padding:.8rem}
 fieldset label{margin:.35rem 0}
 .status{font-weight:650;color:var(--teal);min-height:1.4em}
 footer{border-top:1px solid var(--line);padding:1rem 0 2rem;color:var(--muted);font-size:.83rem;margin-top:1.4rem}
 @media print{header{background:white;color:var(--ink);border-bottom:1px solid var(--line);padding:0}.brand,.crumb,.jump,.controls,button,footer,#animation{display:none}.kicker,.lede{color:var(--ink)}section{break-inside:avoid}.shell{width:100%}}
+@media(max-width:500px){.concept-node summary{font-size:.92rem}.concept-node summary small,.concept-node p{font-size:.86rem}.edge{min-height:2.2rem}}

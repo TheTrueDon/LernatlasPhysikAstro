@@ -1,2 +1,31 @@
 <?xml version='1.0' encoding='utf-8'?>
-<aufgabenpool thema="erde" titel="Erde als Beobachtungsstandort" version="1" />
+<aufgabenpool thema="erde" titel="Erde als Beobachtungsstandort" version="1">
+  <aufgabe id="erde-01" typ="auswahl" niveau="basis">
+    <frage>Welche Bewegung verursacht den täglichen Wechsel von Tag und Nacht?</frage>
+    <option richtig="ja">Die Drehung der Erde um ihre Achse.</option>
+    <option richtig="nein">Der tägliche Umlauf der Sonne um die Erde.</option>
+    <loesung>Die Erde dreht sich ungefähr einmal in 24 Stunden um ihre Achse.</loesung>
+  </aufgabe>
+  <aufgabe id="erde-02" typ="auswahl" niveau="basis">
+    <frage>In welche Richtung dreht sich die Erde?</frage>
+    <option richtig="ja">Von Westen nach Osten.</option>
+    <option richtig="nein">Von Osten nach Westen.</option>
+    <loesung>Darum erscheint die Sonne im Tageslauf ungefähr im Osten aufzusteigen und im Westen unterzugehen.</loesung>
+  </aufgabe>
+  <aufgabe id="erde-03" typ="freitext" niveau="standard">
+    <frage>Erkläre mit der Erdrotation, warum es an einem Beobachtungsort Tag und Nacht gibt.</frage>
+    <hinweis>Die Sonne beleuchtet stets ungefähr eine Erdhalbkugel.</hinweis>
+    <loesung>Der Ort dreht sich mit der Erde abwechselnd auf die beleuchtete und die unbeleuchtete Erdseite.</loesung>
+  </aufgabe>
+  <aufgabe id="erde-04" typ="auswahl" niveau="standard">
+    <frage>Welche Kombination hilft, eine Himmelsbeobachtung nachvollziehbar festzuhalten?</frage>
+    <option richtig="ja">Beobachtungsort, Datum, Uhrzeit und Himmelsrichtung.</option>
+    <option richtig="nein">Nur der Name des beobachteten Objekts.</option>
+    <loesung>Der Himmelsanblick hängt von Ort und Zeit ab.</loesung>
+  </aufgabe>
+  <aufgabe id="erde-05" typ="freitext" niveau="vertiefung">
+    <frage>Warum stimmt die zivile Uhrzeit des Sonnenaufgangs nicht jeden Tag genau mit 6 Uhr lokaler Sonnenzeit überein?</frage>
+    <hinweis>Die 6-Uhr-Angabe gilt nur als vereinfachte Orientierung für die Tagundnachtgleiche.</hinweis>
+    <loesung>Jahreszeit, geografische Länge und Breite sowie die Abweichung zwischen Zonenzeit und lokaler Sonnenzeit beeinflussen die Uhrzeit.</loesung>
+  </aufgabe>
+</aufgabenpool>

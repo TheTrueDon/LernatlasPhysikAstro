@@ -1,2 +1,31 @@
 <?xml version='1.0' encoding='utf-8'?>
-<aufgabenpool thema="spiegel-linsen" titel="Spiegel, Brechung und Linsen" version="1" />
+<aufgabenpool thema="spiegel-linsen" titel="Spiegel, Brechung und Linsen" version="1">
+  <aufgabe id="spiegel-linsen-01" typ="auswahl" niveau="basis">
+    <frage>Von welcher Linie werden Einfalls- und Reflexionswinkel gemessen?</frage>
+    <option richtig="ja">Vom Lot auf die Oberfläche.</option>
+    <option richtig="nein">Von der Oberfläche selbst.</option>
+    <loesung>Die Winkel werden zur Senkrechten auf der Oberfläche gemessen.</loesung>
+  </aufgabe>
+  <aufgabe id="spiegel-linsen-02" typ="auswahl" niveau="basis">
+    <frage>Welche Aussage gilt für die Reflexion am ebenen Spiegel?</frage>
+    <option richtig="ja">Einfallswinkel und Reflexionswinkel sind gleich groß.</option>
+    <option richtig="nein">Der Reflexionswinkel ist immer doppelt so groß.</option>
+    <loesung>Beide Winkel werden vom Lot aus gemessen.</loesung>
+  </aufgabe>
+  <aufgabe id="spiegel-linsen-03" typ="auswahl" niveau="standard">
+    <frage>Was kann eine Sammellinse mit parallel zur optischen Achse einfallenden Strahlen tun?</frage>
+    <option richtig="ja">Sie bündelt sie im Brennpunkt.</option>
+    <option richtig="nein">Sie lenkt alle Strahlen vom Brennpunkt weg.</option>
+    <loesung>Der Brennpunkt liegt bei einer idealen Sammellinse auf der optischen Achse.</loesung>
+  </aufgabe>
+  <aufgabe id="spiegel-linsen-04" typ="freitext" niveau="standard">
+    <frage>Nenne zwei Merkmale eines reellen Bildes an einer Sammellinse.</frage>
+    <hinweis>Ein reelles Linsenbild ist bei einem Gegenstand außerhalb der Brennweite umgekehrt.</hinweis>
+    <loesung>Die Lichtstrahlen treffen sich tatsächlich auf der Bildseite; das Bild kann auf einem Schirm aufgefangen werden.</loesung>
+  </aufgabe>
+  <aufgabe id="spiegel-linsen-05" typ="freitext" niveau="vertiefung">
+    <frage>Beschreibe, was mit einem Lichtstrahl beim Übergang in einen optisch dichteren Stoff geschieht, wenn er schräg auf die Grenzfläche trifft.</frage>
+    <hinweis>Die Richtung wird relativ zum Lot beschrieben.</hinweis>
+    <loesung>Er wird zum Lot hin gebrochen. Bei senkrechtem Einfall ändert sich seine Richtung nicht.</loesung>
+  </aufgabe>
+</aufgabenpool>
