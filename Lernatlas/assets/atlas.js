@@ -150,11 +150,14 @@ function line(ctx, x1, y1, x2, y2, color = colors.teal, dash = []) {
   ctx.stroke();
   ctx.setLineDash([]);
 }
-function arrow(ctx, x1, y1, x2, y2, color = colors.teal, head = 7) {
-  line(ctx,x1,y1,x2,y2,color);
+function arrow(ctx, x1, y1, x2, y2, color = colors.teal, head = 7, width = 1, dash = []) {
+  ctx.lineWidth = width;
+  line(ctx,x1,y1,x2,y2,color,dash);
+  ctx.setLineDash([]);
   const angle=Math.atan2(y2-y1,x2-x1), wing=.48;
   line(ctx,x2,y2,x2-head*Math.cos(angle-wing),y2-head*Math.sin(angle-wing),color);
   line(ctx,x2,y2,x2-head*Math.cos(angle+wing),y2-head*Math.sin(angle+wing),color);
+  ctx.lineWidth = 1;
 }
 function circle(ctx, x, y, r, fill) {
   ctx.beginPath();
@@ -193,27 +196,37 @@ const models = {
     choices:[{label:'Richtung von F₂',initial:'entgegen',options:[['gleich','in dieselbe Richtung'],['entgegen','entgegen der Richtung von F₁']]}],
     draw(ctx,w,h,p,f2max,direction='entgegen') {
       const f1=6, f2=f2max*p, sign=direction==='gleich'?1:-1, resultant=f1+sign*f2;
-      const origin=w*.38, cy=h*.50, scale=Math.min(23,(w-116)/22);
-      line(ctx,34,cy,w-20,cy,'#9badaa');
+      const origin=w*.38, cy=h*.39;
+      const scale=Math.max(0,Math.min(16,(origin-26)/10,(w-24-origin)/16));
       ctx.fillStyle='#d9ebe5';ctx.strokeStyle=colors.teal;ctx.lineWidth=2;
-      ctx.fillRect(origin-25,cy-20,50,40);ctx.strokeRect(origin-25,cy-20,50,40);
-      circle(ctx,origin-14,cy+22,5,colors.ink);circle(ctx,origin+14,cy+22,5,colors.ink);
-      label(ctx,'Körper',origin-21,cy-29);
-      arrow(ctx,origin,cy-42,origin+f1*scale,cy-42,colors.blue,8);
-      label(ctx,'F₁ = 6 N',origin+2,cy-53,colors.blue);
-      arrow(ctx,origin,cy+2,origin+sign*f2*scale,cy+2,colors.orange,8);
-      label(ctx,`F₂ = ${german(f2,1)} N`,sign>0?origin+4:Math.max(4,origin-sign*f2*scale-72),cy+26,colors.orange);
-      if(Math.abs(resultant)<.05) {
-        circle(ctx,origin,cy+65,4,colors.teal);
-        label(ctx,'F₍ges₎ = 0 N',origin+12,cy+71,colors.teal);
-      } else {
-        arrow(ctx,origin,cy+65,origin+resultant*scale,cy+65,colors.teal,8);
-        label(ctx,`F₍ges₎ = ${german(Math.abs(resultant),1)} N`,
-          resultant>0?origin+4:Math.max(4,origin+resultant*scale-112),cy+91,colors.teal);
-      }
+      ctx.fillRect(origin-27,cy-21,54,42);ctx.strokeRect(origin-27,cy-21,54,42);
+      circle(ctx,origin-15,cy+23,4,colors.ink);circle(ctx,origin+15,cy+23,4,colors.ink);
+      label(ctx,'Körper',origin-23,cy-30);
+
+      const x1=origin+f1*scale, x2=origin+sign*f2*scale, xg=origin+resultant*scale;
+      arrow(ctx,origin,cy,x1,cy,colors.blue,8,1.8);
+      if(f2>.04) arrow(ctx,origin,cy,x2,cy,colors.orange,8,1.8,[5,3]);
+      if(Math.abs(resultant)>.04) arrow(ctx,origin,cy,xg,cy,colors.teal,8,2);
+
+      const nearTip=(end,dir)=>Math.max(3,Math.min(w-24,dir>0?end-21:end+5));
+      label(ctx,'F₁',nearTip(x1,1),cy-14,colors.blue);
+      label(ctx,'F₂',nearTip(x2,sign),cy+25,colors.orange);
+      if(Math.abs(resultant)>.04) label(ctx,'F₍ges₎',nearTip(xg,resultant>0?1:-1),cy-32,colors.teal);
+      else label(ctx,'F₍ges₎ = 0',origin+8,cy-32,colors.teal);
+
+      ctx.beginPath();ctx.arc(origin,cy,5,0,tau);
+      ctx.fillStyle='#fff';ctx.fill();ctx.strokeStyle=colors.ink;ctx.lineWidth=1.5;ctx.stroke();
+      circle(ctx,origin,cy,2.3,colors.ink);
+
+      ctx.font='12px system-ui';ctx.fillStyle=colors.blue;
+      ctx.fillText(`Legende: F₁ = 6 N · F₂ = ${german(f2,1)} N`,12,h-34);
+      ctx.fillStyle=colors.teal;
+      ctx.fillText(`F₍ges₎ = ${german(Math.abs(resultant),1)} N · Angriffspunkt = Schwerpunkt`,12,h-14);
+      ctx.font='15px system-ui';
+
       const relation=sign>0?'gleichgerichtet':'entgegengesetzt';
       const orientation=resultant===0?'keine resultierende Kraft':resultant>0?'nach rechts':'nach links';
-      return `F₁ = 6 N nach rechts · F₂ = ${german(f2,1)} N ${relation} · F₍ges₎ = ${german(Math.abs(resultant),1)} N ${orientation}. Die Richtung der resultierenden Kraft beschreibt die Bewegungsänderung.`;
+      return `F₁ = 6 N nach rechts · F₂ = ${german(f2,1)} N ${relation} · F₍ges₎ = ${german(Math.abs(resultant),1)} N ${orientation}. Beide Einzelkräfte und die resultierende Kraft greifen im dargestellten Modell am markierten Schwerpunkt an.`;
     }
   },
   mond: {

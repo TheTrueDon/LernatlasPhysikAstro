@@ -1,54 +1,29 @@
-# Lernatlas Physik & Astronomie
+# Lernatlas Thüringen
 
-Ein modularer, deutschsprachiger Lernatlas für den Physik- und Astronomieunterricht. Der aktuelle Schwerpunkt liegt auf Thüringen: Die Inhalte sind nach Schulformen und Klassenstufen gegliedert und werden schrittweise um Lerntexte, Skizzen, Animationen, Versuchsprotokolle, Aufgaben und Sachstrukturdiagramme ergänzt.
+Öffne **website/index.html** direkt im Browser. Die Startseite, Lernmodule und Tests funktionieren lokal ohne Server. Der Ordner `website/` enthält alle Dateien, die ein statischer Webserver benötigt. Für eine Online-Veröffentlichung lade den kompletten Ordner auf dein Hosting. Beim Kopieren müssen `assets/` und sämtliche Unterordner erhalten bleiben.
 
-## Projektstand
+## Inhalt und Navigation
 
-Die bearbeitbare Projektstruktur liegt direkt im Repository im Ordner `Lernatlas/` und kann dort erweitert werden. Die Checkliste und der Ablauf zum Ergänzen neuer Themen liegen im Repository-Hauptverzeichnis.
+Regelschule Klasse 7–10 und Gymnasium Klasse 7–12. Der Weg führt von der Schulform über die Klassenstufe zum Themengebiet und zu den einzelnen Lernmodulen. Testseiten gibt es pro Thema und gebündelt pro Themengebiet. Die vier fertigen Beispiele behandeln Dichte, Mondphasen, den waagerechten Wurf und die Keplerschen Gesetze.
 
-- [Lehrplan-Themencheckliste 2026/27](03-Lernatlas_Themencheckliste_Lehrplan_2026-27.md)
-- [Workflow: ein Thema ergänzen](02-workflow-add-thema.md)
+Der Katalog orientiert sich am Schuljahr 2026/27. Der neue Rahmen in Klasse 7 und die bisherigen Rahmen für die übrigen Jahrgänge sind sichtbar gekennzeichnet. Der Prototyp ist ein redaktioneller Startkatalog. Bei Doppeljahrgängen teilen sich zwei Klassen einen Themenrahmen. Vor Erweiterungen sind genaue Klassenbindung, Anspruchsniveau und Lehrplanfassung anhand der Quellen zu prüfen. Themen in Vorbereitung haben jeweils eine leere gültige XML-Datei.
 
-Die Checkliste unterscheidet den neuen gemeinsamen Themenrahmen Physik und Astronomie, ältere Übergangsprofile sowie die Qualifikationsphase. Jahrgangszuordnungen, die der Lehrplan nicht verbindlich festlegt, sind als schulische Planung gekennzeichnet.
+## Im ChatGPT-Projekt weiterarbeiten
 
-## Schnellstart
+Den ZIP-Ordner entpacken. Gib einem neuen Projekt mindestens **SEITENSTRUKTUR.md**, **inhalte/katalog.json**, **inhalte/themen.json**, **inhalte/module.json**, **build.py**, **assets/atlas.js**, **assets/design.css** und **vorlagen/aufgabenpool.xml**. Für Änderungen an einem vorhandenen Thema zusätzlich dessen XML-Datei unter `aufgaben/` mitgeben. Das ZIP enthält den ganzen Projektstand einschließlich der fertigen Website.
 
-Voraussetzung ist Python 3. Im Projektordner:
+Beispielauftrag für das Projekt:
 
-```bash
-cd Lernatlas
+> Ergänze das Thema „Transformator und Stromübertragung“ für Gymnasium 9/10. Verwende SEITENSTRUKTUR.md. Erstelle Hefteintrag, beschriftete Skizze, steuerbares Modell, Versuchsprotokoll, Sachstrukturdiagramm und einen XML-Pool mit Musterlösungen. Gib die vollständigen geänderten Dateien zurück und prüfe den Build.
+
+## Neu bauen
+
+Mit Python 3 und ohne Zusatzpakete aus dem Projektordner:
+
+```sh
 python3 build.py
 ```
 
-Der Build erzeugt die Website in `Lernatlas/website/`. Zum lokalen Ansehen kann `Lernatlas/website/index.html` direkt im Browser geöffnet werden. Für eine Bearbeitung sollte immer vom aktuellen Quellstand ausgegangen werden; Änderungen an generierten HTML-Seiten werden beim nächsten Build überschrieben.
+Bearbeite die Quellen in `inhalte/`, `aufgaben/` oder `assets/`. Der Build kopiert die Aufgabenpools und bettet ihren Text in die Testseiten ein, sodass auch `file://` funktioniert. Nach dem Umbau oder Entfernen von Routen den generierten Ordner `website/` vor dem Neubau leeren, damit keine alten Seiten liegen bleiben.
 
-## Aufbau
-
-| Pfad | Inhalt |
-| --- | --- |
-| `Lernatlas/inhalte/katalog.json` | Schulformen, Klassenstufen, Themengebiete und Navigation |
-| `Lernatlas/inhalte/themen.json` | Themen-IDs und grundlegende Metadaten |
-| `Lernatlas/inhalte/module.json` | Lernziele, Hefteinträge, Skizzen, Protokolle und Sachstrukturdiagramme |
-| `Lernatlas/aufgaben/` | Aufgabenpools als XML mit Hinweisen und Lösungen |
-| `Lernatlas/assets/` | Gemeinsames Design und interaktive Animationen |
-| `Lernatlas/vorlagen/` | Vorlagen für Lernmodule und Aufgabenpools |
-| `Lernatlas/build.py` | Baut Themenseiten, Navigation und Selbsttests |
-| `Lernatlas/website/` | Generierte, lokal anzeigbare Website |
-| `Lernatlas/SEITENSTRUKTUR.md` | Vorgaben für Aufbau und Gestaltung einer Themenseite |
-
-## Ein neues Thema ergänzen
-
-1. Prüfen, ob das Thema bereits eine passende ID in `inhalte/themen.json` und einen Eintrag in `inhalte/katalog.json` hat.
-2. Lerninhalte in `inhalte/module.json` ergänzen: Lernziel, Hefteintrag, Skizze, Protokoll und Sachstrukturdiagramm.
-3. Animation in `assets/atlas.js` ergänzen, falls sie zum Thema passt; Modell-ID bei Bedarf in `build.py` zulassen.
-4. Aufgaben mit Hinweisen und Musterlösungen in `aufgaben/<themen-id>.xml` eintragen.
-5. Mit `python3 build.py` die Website neu erzeugen und Navigation sowie Seiten prüfen.
-6. Den Themenstatus in der Checkliste aktualisieren, sobald das Modul vollständig ausgearbeitet und erreichbar ist.
-
-Die ausführliche Schritt-für-Schritt-Anleitung steht in [`02-workflow-add-thema.md`](02-workflow-add-thema.md). Für Seitenaufbau und Mindestbestandteile gilt [`Lernatlas/SEITENSTRUKTUR.md`](Lernatlas/SEITENSTRUKTUR.md).
-
-## Inhalte und Lizenz
-
-Die Lehrplan-Checkliste beschreibt den Geltungsbereich der Inhalte und kennzeichnet Übergangs- und Planungszuordnungen. Bitte vor der Übernahme in den Unterricht die jeweils geltende Lehrplanfassung und schulinterne Planung berücksichtigen.
-
-Die vorhandene `LICENSE` im Repository gilt für die darunter fallenden Dateien. Für neu hinzugefügte Materialien sind Urheberrecht und Quellenangaben vor der Veröffentlichung zu klären.
+Die Tests sind für die Selbstkontrolle gedacht. Die Musterlösungen stehen im ausgelieferten XML. Protokolleingaben werden nicht übertragen. Das Formular bietet einen Export als Textdatei.

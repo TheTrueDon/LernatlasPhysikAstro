@@ -12,6 +12,10 @@ Für **„Transformator und Stromübertragung“** sind der Menüeintrag und der
 
 Zuerst eine eindeutige Themen-ID in `inhalte/themen.json` anlegen, sie in `inhalte/katalog.json` dem passenden Themengebiet zuordnen und `aufgaben/<themen-id>.xml` anlegen. Danach läuft es wie oben. Wird dieselbe Themen-ID in mehreren Klassen verlinkt, verwenden diese überall denselben Inhalt und Aufgabenpool. Für unterschiedliche Anforderungen kannst du eigene IDs vergeben.
 
+### Darstellung von Kraftpfeilen
+
+In jeder Abbildung und Animation mit Kraftpfeilen beginnt **jeder Kraftpfeil an einem markierten Angriffspunkt** (Punkt). Ist kein anderer Angriffspunkt angegeben, liegt der Punkt im Schwerpunkt des Körpers; bei symmetrischen Körpern ist das in der Regel die Mitte. Beschrifte Pfeile direkt am Pfeil. Wenn mehrere Beschriftungen die Darstellung unübersichtlich machen, steht nur das Formelzeichen am jeweiligen Pfeil; die Zahlenwerte kommen in eine gut lesbare Legende. Pfeile dürfen nicht ohne sichtbaren Angriffspunkt beginnen.
+
 ### So gibst du es an dein GPT-Projekt
 
 Hinterlege den **aktuellen Quellstand** mit `SEITENSTRUKTUR.md`, `build.py` und den Ordnern `inhalte/`, `aufgaben/`, `assets/` und `vorlagen/`. Der generierte Ordner `website/` ist für die Weiterarbeit entbehrlich. Für einen vollständigen Build braucht das Projekt auch die XML-Dateien der übrigen Themen, einschließlich der leeren Pools.

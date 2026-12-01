@@ -26,6 +26,10 @@ Neue Zuordnungen erhalten einen Lehrplanbezug in `katalog.json`. Bei gemeinsamem
 6. **Lernzettel** als Sachstrukturdiagramm. Ordne die Kästen so, dass fachliche Beziehungen erkennbar sind. Formuliere in jedem aufklappbaren Kasten den Zusammenhang. Eine bloße Wortliste reicht nicht.
 7. **Teste dich** mit Aufgaben verschiedener Niveaus, exakten Einheiten, sinnvoller Toleranz und Musterlösungen.
 
+### Darstellung von Kraftpfeilen
+
+In jeder Abbildung und Animation mit Kraftpfeilen beginnt **jeder Kraftpfeil an einem markierten Angriffspunkt** (Punkt). Ist kein anderer Angriffspunkt angegeben, liegt der Punkt im Schwerpunkt des Körpers; bei symmetrischen Körpern ist das in der Regel die Mitte. Beschrifte Pfeile direkt am Pfeil. Wenn mehrere Beschriftungen die Darstellung unübersichtlich machen, steht nur das Formelzeichen am jeweiligen Pfeil; die Zahlenwerte kommen in eine gut lesbare Legende. Pfeile dürfen nicht ohne sichtbaren Angriffspunkt beginnen.
+
 In `vorlagen/lernmodul.json` steht die Objektstruktur für `inhalte/module.json`. Die Einträge `heft` und `diagramm` enthalten Paare aus Titel und Erklärung. `protokoll` ist eine Liste von Schritten. Ein Eintrag unter `modell` verweist auf `models` in `assets/atlas.js`. Ein neues Modell braucht Reglergrenzen, Anfangswert, eine Skizzenphase und eine Zeichenfunktion `draw(ctx, width, height, phase, parameter)`. Die Phase liegt zwischen 0 und 1. Die Funktion liefert eine kurze Textbeschreibung der sichtbaren Werte. Ergänze den neuen Modellnamen auch in der Modellprüfung von `build.py`.
 
 ## XML-Aufgabenpools

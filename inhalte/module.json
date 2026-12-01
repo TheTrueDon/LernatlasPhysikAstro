@@ -1,0 +1,834 @@
+{
+  "dichte": {
+    "ziel": "Bestimme die Dichte eines Körpers aus Masse und Volumen.",
+    "heft": [
+      [
+        "Was ist Dichte?",
+        "Die Dichte gibt an, wie viel Masse in einem bestimmten Volumen steckt. Für einen homogenen Körper ist sie eine Stoffeigenschaft."
+      ],
+      [
+        "Formel und Einheit",
+        "ρ = m / V. Sind m in g und V in cm³ gegeben, erhältst du ρ in g/cm³. Es gilt 1 g/cm³ = 1000 kg/m³."
+      ],
+      [
+        "Beispiel",
+        "Ein Körper hat m = 54 g und V = 20 cm³. Damit ist ρ = 2,7 g/cm³."
+      ]
+    ],
+    "skizze": "Der Würfel steht für das Volumen V. Die rote Zahl zeigt seine Masse m.",
+    "animation": "Verändere bei gleicher Dichte die Kantenlänge. Vergleiche, wie sich Volumen und Masse ändern.",
+    "modell": "dichte",
+    "protokoll": [
+      "Miss die drei Kanten eines Quaders und wiege ihn.",
+      "Notiere Länge, Breite, Höhe und Masse mit Einheit. Gib an, wie genau du ablesen konntest.",
+      "Berechne V = a · b · c und anschließend ρ. Vergleiche mit einem Tabellenwert und nenne mögliche Abweichungsursachen."
+    ],
+    "diagramm": [
+      {
+        "titel": "Körper",
+        "kurz": "besitzt Masse und Volumen",
+        "erklaerung": "Masse m und Volumen V werden gemessen oder aus Messwerten bestimmt.",
+        "weiter": "werden zu einer Stoffkennzahl verknüpft"
+      },
+      {
+        "titel": "Messen",
+        "kurz": "Waage und Volumenbestimmung",
+        "erklaerung": "Masse und Volumen benötigen jeweils eine passende Einheit.",
+        "weiter": "ermöglicht die Quotientenbildung"
+      },
+      {
+        "titel": "Dichte",
+        "kurz": "ρ = m / V",
+        "erklaerung": "Die Dichte gibt die Masse pro Volumen an. Bei gleichem Stoff bleibt sie für homogene Proben gleich.",
+        "weiter": "hilft Stoffe zu vergleichen"
+      },
+      {
+        "titel": "Vergleich",
+        "kurz": "gleiche Volumina gegenüberstellen",
+        "erklaerung": "Bei gleichem Volumen besitzt der Stoff mit der größeren Dichte die größere Masse."
+      }
+    ],
+    "modellhinweis": "Vereinfachtes Modell eines homogenen Würfels mit konstanter Dichte; Masse und Volumen wachsen mit der dritten Potenz der Kantenlänge.",
+    "beispiel": {
+      "aufgabe": "Ein Quader hat die Masse 120 g und das Volumen 40 cm³. Berechne seine Dichte.",
+      "loesung": [
+        "ρ = m / V = 120 g / 40 cm³.",
+        "ρ = 3,0 g/cm³.",
+        "Die Einheit ergibt sich aus g geteilt durch cm³."
+      ]
+    }
+  },
+  "mondphasen": {
+    "ziel": "Erkläre die Mondphasen mit der Beleuchtung des Mondes und seiner Stellung relativ zu Erde und Sonne.",
+    "heft": [
+      [
+        "Beleuchtung und Blickrichtung",
+        "Die Sonne beleuchtet immer ungefähr eine Hälfte des Mondes. Von der Erde aus sehen wir im Monatslauf verschieden große Teile dieser beleuchteten Hälfte."
+      ],
+      [
+        "Hauptphasen",
+        "Die Folge lautet Neumond → erstes Viertel → Vollmond → letztes Viertel. Beim ersten und letzten Viertel ist ungefähr die Hälfte der sichtbaren Mondscheibe beleuchtet."
+      ],
+      [
+        "Keine Erdschatten-Erklärung",
+        "Die Mondphasen entstehen nicht dadurch, dass der Erdschatten über den Mond wandert. Eine Mondfinsternis ist ein eigenes Ereignis."
+      ],
+      [
+        "Mondfinsternis",
+        "Bei Vollmond kann der Mond in den Erdschatten eintreten, wenn er nahe an einem Knoten seiner gegen die Erdbahnebene geneigten Bahn steht. Deshalb gibt es nicht bei jedem Vollmond eine Mondfinsternis."
+      ]
+    ],
+    "skizze": "Draufsicht auf die Mondbahn. Das Licht kommt von links. Rechts daneben steht die vereinfachte Ansicht von der Erde.",
+    "animation": "Verschiebe den Mond auf seiner Bahn. Vergleiche die beleuchtete Hälfte im Raum mit dem Anteil, den eine beobachtende Person auf der Erde sieht.",
+    "modell": "mond",
+    "protokoll": [
+      "Beobachte den Mond an mindestens drei geeigneten Terminen.",
+      "Notiere Datum, Uhrzeit, Himmelsrichtung und Wetter. Zeichne die sichtbare beleuchtete Form.",
+      "Ordne die Phase zu und erläutere, wie sich der beleuchtete Anteil verändert hat."
+    ],
+    "diagramm": [
+      {
+        "titel": "Sonnenlicht",
+        "kurz": "beleuchtet ungefähr eine Mondhälfte",
+        "erklaerung": "Die beleuchtete Hälfte richtet sich zur Sonne. Die gegenüberliegende Hälfte liegt im Schatten des Mondes.",
+        "weiter": "ändert sich mit der Mondstellung relativ zur Erde"
+      },
+      {
+        "titel": "Mondumlauf",
+        "kurz": "Mond bewegt sich um die Erde",
+        "erklaerung": "Bei unterschiedlichen Stellungen sehen Beobachtende auf der Erde verschieden große Teile der beleuchteten Mondhälfte.",
+        "weiter": "bestimmt die sichtbare Beleuchtung"
+      },
+      {
+        "titel": "Blick von der Erde",
+        "kurz": "sichtbare und beleuchtete Hälfte vergleichen",
+        "erklaerung": "Die Mondphase beschreibt die Form des von der Erde aus sichtbaren beleuchteten Teils. Der Erdschatten ist dafür nicht verantwortlich.",
+        "weiter": "ergibt eine Phase"
+      },
+      {
+        "titel": "Mondphase",
+        "kurz": "Neumond, Viertel, Vollmond",
+        "erklaerung": "Die Phasenfolge wiederholt sich in etwa 29,5 Tagen von Neumond zu Neumond.",
+        "weiter": "kann mit einer Finsternis zusammentreffen"
+      },
+      {
+        "titel": "Finsternis",
+        "kurz": "Sonne, Erde und Mond stehen nahe einer Linie",
+        "erklaerung": "Eine Mondfinsternis tritt nur bei Vollmond nahe einem Bahnknoten auf; die Mondbahn ist gegen die Erdbahnebene geneigt."
+      }
+    ],
+    "modellhinweis": "Die Bahn ist schematisch und nicht maßstabsgetreu. Die Neigung der Mondbahn ist in dieser einfachen Animation nicht dargestellt.",
+    "beispiel": {
+      "aufgabe": "Der Mond steht im ersten Viertel. Erkläre, warum wir ungefähr die Hälfte seiner sichtbaren Scheibe beleuchtet sehen, obwohl die Sonne weiterhin eine Hälfte des Mondes beleuchtet.",
+      "loesung": [
+        "Die Sonne beleuchtet unabhängig von der Phase stets ungefähr eine Hälfte des Mondes.",
+        "Im ersten Viertel sehen wir von der Erde aus ungefähr die Hälfte dieser beleuchteten Mondhälfte.",
+        "Die Phase entsteht durch die Stellung von Sonne, Erde und Mond sowie unsere Blickrichtung; sie ist kein Erdschatten."
+      ]
+    }
+  },
+  "waagerechter-wurf": {
+    "ziel": "Zerlege die Bewegung und berechne Flugzeit und Wurfweite.",
+    "heft": [
+      [
+        "Waagerechte Bewegung",
+        "Ohne Luftwiderstand bleibt die waagerechte Geschwindigkeit v₀ konstant. Die Strecke ist x = v₀ · t."
+      ],
+      [
+        "Senkrechte Bewegung",
+        "Mit y nach unten und Start im Ursprung gilt für die Fallstrecke y = ½ · g · t². Dabei ist die senkrechte Startgeschwindigkeit null."
+      ],
+      [
+        "Flugzeit und Weite",
+        "Aus h = ½ · g · t² folgt t = √(2h/g). Dieselbe Zeit setzt du in w = v₀ · t ein. Für h = 1,25 m und v₀ = 3 m/s erhältst du t ≈ 0,505 s und w ≈ 1,51 m."
+      ]
+    ],
+    "skizze": "Die Bahn entsteht aus der waagerechten Strecke x und der nach unten gemessenen Fallstrecke y.",
+    "animation": "Verändere v₀ bei gleicher Höhe. Vergleiche den Auftreffpunkt und die Flugzeit mit denen des vorherigen Laufs.",
+    "modell": "wurf",
+    "protokoll": [
+      "Miss die Fallhöhe bis zur Auftreffebene. Markiere das Lot des Abwurfpunkts.",
+      "Notiere die beobachtete Bahn und die horizontale Weite. Nutze bei Bedarf eine seitliche Zeitlupe zur Bestimmung der Flugzeit.",
+      "Vergleiche gemessene und berechnete Flugzeit. Benenne Einflüsse wie Ablesegenauigkeit und Startwinkel."
+    ],
+    "diagramm": [
+      {
+        "titel": "Waagerechter Abwurf",
+        "kurz": "Startgeschwindigkeit v₀ horizontal",
+        "erklaerung": "Die horizontale und senkrechte Bewegung können getrennt betrachtet werden.",
+        "weiter": "horizontal bleibt die Geschwindigkeit konstant"
+      },
+      {
+        "titel": "Waagerechte Bewegung",
+        "kurz": "x = v₀ · t",
+        "erklaerung": "Ohne Luftwiderstand wird horizontal in gleichen Zeiten die gleiche Strecke zurückgelegt.",
+        "weiter": "senkrecht wirkt die Erdbeschleunigung"
+      },
+      {
+        "titel": "Senkrechter Fall",
+        "kurz": "h = ½ · g · t²",
+        "erklaerung": "Die Fallbewegung beginnt mit senkrechter Startgeschwindigkeit null.",
+        "weiter": "bestimmt die gemeinsame Flugzeit"
+      },
+      {
+        "titel": "Flugzeit und Weite",
+        "kurz": "t = √(2h/g); w = v₀ · t",
+        "erklaerung": "Die Fallhöhe bestimmt die Flugzeit. Dieselbe Zeit liefert mit v₀ die horizontale Wurfweite."
+      }
+    ],
+    "modellhinweis": "Die Bahn ist ein Modell ohne Luftwiderstand. Die waagerechte Startgeschwindigkeit bleibt konstant; senkrecht wirkt die Erdbeschleunigung g = 9,81 m/s².",
+    "beispiel": {
+      "aufgabe": "Ein Ball verlässt einen Tisch waagerecht mit 2,0 m/s. Die Tischhöhe beträgt 1,25 m. Berechne die Flugzeit und Wurfweite; verwende g = 9,81 m/s².",
+      "loesung": [
+        "t = √(2h/g) = √(2 · 1,25 m / 9,81 m/s²) ≈ 0,505 s.",
+        "Die waagerechte Bewegung ist gleichförmig: w = v₀ · t = 2,0 m/s · 0,505 s ≈ 1,01 m.",
+        "Das Ergebnis gilt ohne Luftwiderstand und bei waagerechtem Abwurf."
+      ]
+    }
+  },
+  "kepler": {
+    "ziel": "Erkläre eine Planetenbahn und vergleiche Umlaufzeiten.",
+    "heft": [
+      [
+        "Erstes Gesetz",
+        "Planeten bewegen sich auf Ellipsen. Die Sonne steht in einem Brennpunkt."
+      ],
+      [
+        "Zweites Gesetz",
+        "Die Verbindungslinie Sonne–Planet überstreicht in gleichen Zeiten gleiche Flächen. In Sonnennähe bewegt sich der Planet schneller."
+      ],
+      [
+        "Drittes Gesetz",
+        "Für Bahnen um dieselbe Zentralkörpermasse gilt T² ∝ a³. T ist die Umlaufzeit und a die große Halbachse. Gravitation hält die Planeten auf ihren Bahnen."
+      ],
+      [
+        "Newtonsche Gravitation",
+        "Zwei Körper ziehen sich an. Für idealisierte kugelförmige Körper gilt außerhalb F = G · m₁ · m₂ / r². Dabei ist r der Abstand der Mittelpunkte. Bei doppeltem Abstand beträgt die Kraft ein Viertel."
+      ]
+    ],
+    "skizze": "Die Sonne steht im linken Brennpunkt. Die Ellipse ist zur Veranschaulichung stärker gestreckt als viele Planetenbahnen.",
+    "animation": "Spiele einen Umlauf ab. Beobachte, wie schnell der Planet durch Sonnennähe und Sonnenferne läuft.",
+    "modell": "kepler",
+    "protokoll": [
+      "Wähle in der Simulation eine Exzentrizität größer als null.",
+      "Vergleiche bei gleicher Wiedergabedauer die zurückgelegten Wegstücke in Sonnennähe und Sonnenferne. Zeichne beide Bahnausschnitte.",
+      "Deute den Vergleich mit dem zweiten Keplerschen Gesetz und benenne, welche Merkmale der Darstellung Modellannahmen sind."
+    ],
+    "diagramm": [
+      {
+        "titel": "Gravitation",
+        "kurz": "bindet den Planeten an den Stern",
+        "erklaerung": "Gravitation wirkt zwischen den Himmelskörpern und hält sie in gebundenen Bahnen.",
+        "weiter": "führt zu einer Ellipsenbahn"
+      },
+      {
+        "titel": "Ellipsenbahn",
+        "kurz": "Stern in einem Brennpunkt",
+        "erklaerung": "Ein Planet bewegt sich idealisiert auf einer Ellipse um den Zentralkörper.",
+        "weiter": "ändert die Geschwindigkeit entlang der Bahn"
+      },
+      {
+        "titel": "Flächensatz",
+        "kurz": "gleiche Flächen in gleichen Zeiten",
+        "erklaerung": "In Sternnähe ist der Planet schneller als in Sternferne.",
+        "weiter": "verknüpft Bahngröße und Umlaufzeit"
+      },
+      {
+        "titel": "Umlaufzeit",
+        "kurz": "T² ∝ a³ für gleiche Zentralkörpermasse",
+        "erklaerung": "Die große Halbachse a und Umlaufzeit T sind über das dritte Keplersche Gesetz verbunden."
+      }
+    ],
+    "modellhinweis": "Die Bahn ist schematisch und stärker elliptisch als die meisten Planetenbahnen. Die Animation verwendet eine ideale Zweikörperbahn.",
+    "beispiel": {
+      "aufgabe": "Ein Planet hat die große Halbachse a = 4 AE. Wie groß ist seine Umlaufzeit um denselben Stern, wenn die Erde mit a = 1 AE eine Umlaufzeit von 1 Jahr hat?",
+      "loesung": [
+        "Nach dem dritten Keplerschen Gesetz gilt T²/a³ = konstant.",
+        "T² = 4³ Jahre² = 64 Jahre².",
+        "T = 8 Jahre."
+      ]
+    }
+  },
+  "beobachten": {
+    "ziel": "Beschreibe physikalische und astronomische Phänomene nachvollziehbar und trenne Beobachtungen von Deutungen.",
+    "heft": [
+      [
+        "Beobachten und deuten",
+        "Eine Beobachtung beschreibt, was unmittelbar wahrnehmbar oder messbar ist. In Physik und Astronomie trennst du sie von der Deutung: „Der Wagen legt in zwei Sekunden etwa einen Meter zurück“ ist eine Beobachtung; „Reibung bremst den Wagen“ ist eine Erklärung mit einem Modell."
+      ],
+      [
+        "Instrumente",
+        "Auge, Fernglas und Fernrohr sammeln Licht. Ein Fernrohr zeigt lichtschwache oder kleine Himmelsobjekte deutlicher; die Öffnung des Objektivs beeinflusst, wie viel Licht aufgenommen wird."
+      ],
+      [
+        "Beobachtungsprotokoll",
+        "Notiere Objekt, Datum, Uhrzeit, Beobachtungsort, Wetter, verwendetes Instrument und deine Wahrnehmung. Wiederhole Beobachtungen, wenn sich das Objekt oder die Bedingungen ändern."
+      ],
+      [
+        "Sicher beobachten",
+        "Sieh niemals ohne dafür zugelassenen, fest vor der Öffnung angebrachten Sonnenfilter durch ein Fernrohr oder Fernglas in die Sonne. Sonnenbrillen und Filter am Okular schützen nicht ausreichend."
+      ]
+    ],
+    "skizze": "Ein ferner Stern sendet annähernd parallele Lichtstrahlen. Das Objektiv des Fernrohrs sammelt sie und erzeugt ein Bild in der Bildebene.",
+    "animation": "Vergrößere die Objektivöffnung. Vergleiche, wie sich das Strahlenbündel und die modellierte Lichtsammelfläche ändern.",
+    "modell": "beobachten",
+    "modellhinweis": "Vereinfachtes Strahlenmodell: Sterne sind so weit entfernt, dass die Strahlen am Fernrohr annähernd parallel ankommen. Die Darstellung zeigt keine reale Bauform eines bestimmten Fernrohrs.",
+    "protokoll": [
+      "Wähle ein helles Himmelsobjekt, das am Abend gut sichtbar ist; beobachte die Sonne nicht durch optische Instrumente.",
+      "Notiere Datum, Uhrzeit, Ort, Wetter und Instrument. Beschreibe zunächst nur, was du siehst.",
+      "Wiederhole die Beobachtung nach einiger Zeit und trenne deine Beobachtung von einer möglichen Erklärung."
+    ],
+    "beispiel": {
+      "aufgabe": "Ein Wagen legt in zwei Sekunden ungefähr einen Meter zurück. Formuliere eine Beobachtung und eine mögliche Deutung. Nenne außerdem drei Angaben, mit denen eine astronomische Beobachtung nachvollziehbar wird.",
+      "loesung": [
+        "Beobachtung: „Der Wagen legt in zwei Sekunden ungefähr einen Meter zurück.“ Sie hält fest, was wahrgenommen oder gemessen wurde.",
+        "Mögliche Deutung: „Eine Kraft verändert die Bewegung des Wagens.“ Für eine genauere Erklärung wären weitere Beobachtungen und ein Modell nötig.",
+        "Für die astronomische Beobachtung notierst du zum Beispiel Objekt, Datum, Uhrzeit, Beobachtungsort, Wetter und verwendetes Instrument."
+      ]
+    },
+    "diagramm": [
+      {
+        "titel": "Beobachtungsfrage",
+        "kurz": "Was soll festgestellt werden?",
+        "erklaerung": "Eine klare Frage legt fest, worauf du achtest und welche Angaben du brauchst.",
+        "weiter": "bestimmt den Beobachtungsplan"
+      },
+      {
+        "titel": "Beobachtungsplan",
+        "kurz": "Ort, Zeit, Bedingungen und Instrument",
+        "erklaerung": "Beobachtungsbedingungen beeinflussen, was sichtbar ist. Ein passendes Instrument hilft, das Ziel zu erkennen.",
+        "weiter": "führt zur sicheren Beobachtung"
+      },
+      {
+        "titel": "Sichere Beobachtung",
+        "kurz": "Objekt gezielt ansehen und beschreiben",
+        "erklaerung": "Halte fest, was du unmittelbar wahrnimmst. Achte auf die sichere Verwendung des Instruments.",
+        "weiter": "liefert Beobachtungsdaten"
+      },
+      {
+        "titel": "Dokumentation",
+        "kurz": "Angaben und Beobachtung notieren",
+        "erklaerung": "Ein Protokoll macht die Beobachtung nachvollziehbar und mit späteren Beobachtungen vergleichbar.",
+        "weiter": "ermöglicht die Deutung"
+      },
+      {
+        "titel": "Auswertung",
+        "kurz": "Beobachtung von Erklärung unterscheiden",
+        "erklaerung": "Ein Modell kann Beobachtungen erklären. Neue Beobachtungen können eine Erklärung stützen oder verändern."
+      }
+    ]
+  },
+  "messen": {
+    "ziel": "Wähle ein geeignetes Messgerät, gib Messwerte mit Einheit an und schätze die Ableseunsicherheit begründet ab.",
+    "heft": [
+      [
+        "Physikalische Größe und Einheit",
+        "Eine Messung ordnet einer physikalischen Größe einen Zahlenwert und eine Einheit zu. Eine Länge von 5,3 cm bedeutet 5,3 · 1 cm."
+      ],
+      [
+        "Messgerät und Skalenteilung",
+        "Wähle ein Messgerät, dessen Messbereich und Skalenteilung zur Aufgabe passen. Bei einem Lineal mit Millimeterteilung entspricht ein Teilstrich 1 mm."
+      ],
+      [
+        "Messunsicherheit",
+        "Jeder Messwert ist mit einer Unsicherheit behaftet. Bei einer analogen Skala kann die Ableseunsicherheit ungefähr eine halbe Teilung betragen, wenn nichts anderes vorgegeben ist. Geräte- und Versuchsbedingungen können die Unsicherheit vergrößern."
+      ],
+      [
+        "Wiederholen und dokumentieren",
+        "Wiederhole eine Messung, wenn es sinnvoll ist, und vergleiche die Ergebnisse. Schreibe Messwert, Einheit, Messgerät und gegebenenfalls die geschätzte Unsicherheit auf."
+      ]
+    ],
+    "skizze": "Ein Gegenstand liegt mit seinem Anfang an der Nullmarke eines Lineals. Die Länge wird an der Skala abgelesen; die Teilung begrenzt die Ablesegenauigkeit.",
+    "animation": "Verschiebe das Ende des Gegenstands auf der Millimeterskala. Lies den Wert ab und vergleiche ihn mit der festgelegten Ableseunsicherheit.",
+    "modell": "messen",
+    "modellhinweis": "Die Animation verwendet ein Lineal mit 1-mm-Teilung und setzt die Ableseunsicherheit vereinfachend mit ±0,5 mm an. Das ist eine Modellannahme, kein allgemeingültiger Wert für jedes Messgerät.",
+    "protokoll": [
+      "Wähle drei Gegenstände und ein geeignetes Messgerät. Prüfe Messbereich und Teilung.",
+      "Miss jede Größe zweimal und notiere alle Werte mit Einheit und Messgerät.",
+      "Vergleiche Wiederholungen, gib eine begründete Unsicherheit an und schreibe einen passenden Messwert auf."
+    ],
+    "beispiel": {
+      "aufgabe": "Ein Gegenstand ist auf einem Lineal mit 1-mm-Teilung 5,3 cm lang. Gib den Messwert in Millimetern an und nenne die angenommene Ableseunsicherheit in Zentimetern.",
+      "loesung": [
+        "5,3 cm = 53 mm.",
+        "Eine halbe Teilung ist 0,5 mm.",
+        "0,5 mm = 0,05 cm. Der Messwert lautet in diesem vereinfachten Modell (5,30 ± 0,05) cm."
+      ]
+    },
+    "diagramm": [
+      {
+        "titel": "Messfrage",
+        "kurz": "Welche Größe soll bestimmt werden?",
+        "erklaerung": "Die Messfrage legt fest, welche Größe und welche Einheit benötigt werden.",
+        "weiter": "bestimmt die Wahl des Messgeräts"
+      },
+      {
+        "titel": "Messgerät",
+        "kurz": "Messbereich und Teilung prüfen",
+        "erklaerung": "Das Gerät muss den erwarteten Wert anzeigen können. Eine feinere Teilung kann genaueres Ablesen ermöglichen.",
+        "weiter": "liefert eine Skalenanzeige"
+      },
+      {
+        "titel": "Messwert",
+        "kurz": "Zahlenwert mit Einheit ablesen",
+        "erklaerung": "Ein Zahlenwert ohne Einheit beschreibt die Messgröße nicht vollständig. Wiederholungen zeigen, wie stark Werte streuen.",
+        "weiter": "wird mit Unsicherheit angegeben"
+      },
+      {
+        "titel": "Messunsicherheit",
+        "kurz": "Ablesegrenze und Bedingungen berücksichtigen",
+        "erklaerung": "Die Teilung des Geräts und die Durchführung begrenzen die Genauigkeit. Eine angegebene Unsicherheit macht diese Grenze sichtbar.",
+        "weiter": "macht den Messwert nachvollziehbar"
+      },
+      {
+        "titel": "Dokumentation",
+        "kurz": "Messgerät, Wert, Einheit und Unsicherheit festhalten",
+        "erklaerung": "Eine vollständige Dokumentation ermöglicht den Vergleich und eine spätere Auswertung."
+      }
+    ]
+  },
+  "licht": {
+    "ziel": "Erkläre die Entstehung eines Schattens mit geradliniger Lichtausbreitung und werte eine einfache Schattenbeobachtung aus.",
+    "heft": [
+      [
+        "Lichtquellen und beleuchtete Körper",
+        "Eine Lichtquelle sendet selbst Licht aus. Ein beleuchteter Körper wird sichtbar, weil er Licht in unsere Augen reflektiert oder streut."
+      ],
+      [
+        "Geradlinige Ausbreitung",
+        "In einem homogenen, durchsichtigen Stoff breitet sich Licht geradlinig aus. Lichtstrahlen sind gedachte Linien, mit denen man die Ausbreitungsrichtung darstellt."
+      ],
+      [
+        "Schatten",
+        "Ein undurchsichtiger Gegenstand hält Licht zurück. Hinter ihm entsteht ein Schatten. Eine ausgedehnte Lichtquelle kann neben dem Kernschatten einen weniger dunklen Halbschatten erzeugen."
+      ],
+      [
+        "Punktquellenmodell",
+        "Bei einer idealisierten Punktlichtquelle verlaufen die Randstrahlen geradlinig und begrenzen einen scharf umrissenen Schatten. Eine reale Lichtquelle hat oft eine Ausdehnung; dann ist der Schattenrand weniger scharf."
+      ]
+    ],
+    "skizze": "Eine Punktlichtquelle beleuchtet einen undurchsichtigen Gegenstand. Zwei Randstrahlen begrenzen den Schatten auf einem Schirm.",
+    "animation": "Verändere den Abstand zwischen Punktlichtquelle und Gegenstand. Vergleiche die Schattenvergrößerung auf dem Schirm.",
+    "modell": "licht",
+    "modellhinweis": "Die Animation verwendet eine ideale Punktlichtquelle und geradlinige Strahlen. Bei einer real ausgedehnten Lichtquelle ist zusätzlich ein Halbschatten möglich.",
+    "protokoll": [
+      "Stelle eine kleine Lichtquelle, einen undurchsichtigen Gegenstand und einen Schirm so auf, dass ein Schatten entsteht.",
+      "Verändere den Abstand zwischen Lichtquelle und Gegenstand, während der Abstand zum Schirm möglichst gleich bleibt.",
+      "Skizziere die Anordnung und beschreibe, wie sich Größe und Rand des Schattens verändern."
+    ],
+    "beispiel": {
+      "aufgabe": "Eine Punktlichtquelle steht 40 cm vor einem 8 cm hohen Gegenstand. Der Schirm ist 40 cm hinter dem Gegenstand. Wie hoch ist der Schatten im Modell?",
+      "loesung": [
+        "Die Entfernung von der Lichtquelle zum Schirm beträgt 40 cm + 40 cm = 80 cm.",
+        "Der Vergrößerungsfaktor ist 80 cm / 40 cm = 2.",
+        "Der Schatten ist 8 cm · 2 = 16 cm hoch. Das Ergebnis gilt für das idealisierte Punktquellenmodell."
+      ]
+    },
+    "diagramm": [
+      {
+        "titel": "Lichtquelle",
+        "kurz": "sendet Licht aus",
+        "erklaerung": "Eine Lichtquelle liefert Licht, das sich in einem durchsichtigen homogenen Stoff geradlinig ausbreitet.",
+        "weiter": "wird durch einen Gegenstand begrenzt"
+      },
+      {
+        "titel": "Undurchsichtiger Gegenstand",
+        "kurz": "hält einen Teil des Lichts zurück",
+        "erklaerung": "Der Gegenstand blockiert die Strahlen, die ihn treffen. Hinter ihm gelangt weniger oder kein Licht an.",
+        "weiter": "erzeugt eine Schattenzone"
+      },
+      {
+        "titel": "Randstrahlen",
+        "kurz": "begrenzen die Schattenform",
+        "erklaerung": "Geradlinige Randstrahlen zeigen, welche Bereiche des Schirms Licht erhalten und welche im Schatten liegen.",
+        "weiter": "legen die Schattenausdehnung fest"
+      },
+      {
+        "titel": "Schirm",
+        "kurz": "macht den Schatten sichtbar",
+        "erklaerung": "Auf dem Schirm wird die beleuchtete Fläche vom Schatten unterschieden. Der Abstand der Bauteile verändert die Größe.",
+        "weiter": "führt zur Beobachtung"
+      },
+      {
+        "titel": "Schattenbeobachtung",
+        "kurz": "Größe und Rand beschreiben",
+        "erklaerung": "Eine Punktquelle ergibt im Modell einen scharfen Rand. Eine ausgedehnte Lichtquelle kann einen Halbschatten erzeugen."
+      }
+    ]
+  },
+  "spiegel-linsen": {
+    "ziel": "Beschreibe Reflexion und Brechung und deute die Bildentstehung an ebener Spiegelfläche und Sammellinse.",
+    "heft": [
+      [
+        "Reflexion am ebenen Spiegel",
+        "Licht wird an einer Spiegelfläche reflektiert. Einfalls- und Reflexionswinkel werden zum Lot gemessen und sind gleich groß. Das Lot steht senkrecht auf der Oberfläche."
+      ],
+      [
+        "Brechung",
+        "Beim Übergang in einen anderen Stoff ändert Licht häufig seine Ausbreitungsrichtung. Beim Übergang in einen optisch dichteren Stoff wird ein Strahl zum Lot hin gebrochen, beim Übergang in einen optisch dünneren Stoff vom Lot weg."
+      ],
+      [
+        "Sammellinse",
+        "Eine Sammellinse bündelt parallel zur optischen Achse einfallende Lichtstrahlen im Brennpunkt. Der Abstand zwischen Linsenmitte und Brennpunkt heißt Brennweite f."
+      ],
+      [
+        "Bild an der Sammellinse",
+        "Bei einem Gegenstand außerhalb der Brennweite kann eine Sammellinse ein reelles, umgekehrtes Bild erzeugen, das auf einem Schirm auffangbar ist. Liegt der Gegenstand zwischen Linse und Brennpunkt, entsteht ein aufrechtes virtuelles Bild."
+      ]
+    ],
+    "skizze": "Die Sammellinse bündelt Strahlen eines Gegenstandspunkts. Bei g = 2f schneiden sich die Hauptstrahlen auf der anderen Seite bei b = 2f; das Bild ist umgekehrt und gleich groß.",
+    "animation": "Verschiebe den Gegenstand relativ zur Brennweite. Verfolge, ob die Strahlen auf der anderen Seite ein reelles Bild bilden oder auseinanderlaufen.",
+    "modell": "spiegel-linsen",
+    "modellhinweis": "Die Linse wird als dünne Sammellinse mit f = 20 cm modelliert. Die Zeichnung ist schematisch; sie zeigt keine Verluste, Linsenfehler oder reale Bauform.",
+    "protokoll": [
+      "Richte eine Sammellinse auf einen entfernten Gegenstand und fange das scharfe Bild auf einem Schirm auf.",
+      "Verändere den Abstand zwischen Gegenstand, Linse und Schirm; notiere, wann das Bild scharf und wann es umgekehrt ist.",
+      "Untersuche zusätzlich mit einem Spiegel die Richtung des Lots und vergleiche Einfalls- und Reflexionswinkel."
+    ],
+    "beispiel": {
+      "aufgabe": "Eine Sammellinse hat die Brennweite f = 20 cm. Ein Gegenstand steht in der doppelten Brennweite g = 40 cm. Beschreibe die Lage und Eigenschaften des Bildes.",
+      "loesung": [
+        "g = 2f. Bei einer dünnen Sammellinse entsteht das reelle Bild auf der anderen Seite ebenfalls bei b = 2f = 40 cm.",
+        "Das Bild ist umgekehrt und gleich groß wie der Gegenstand.",
+        "Weil es reell ist, kann es auf einem Schirm aufgefangen werden."
+      ]
+    },
+    "diagramm": [
+      {
+        "titel": "Licht vom Gegenstand",
+        "kurz": "Strahlen treffen auf eine Oberfläche oder Linse",
+        "erklaerung": "Die Strahlen werden an Grenzflächen reflektiert oder gebrochen. Ihre Richtungen lassen sich mit einem Lot und einer Skizze untersuchen.",
+        "weiter": "bestimmt den weiteren Strahlenweg"
+      },
+      {
+        "titel": "Reflexion und Brechung",
+        "kurz": "Einfallswinkel zum Lot vergleichen",
+        "erklaerung": "Beim Spiegel gilt Einfallswinkel = Reflexionswinkel. Beim Stoffübergang kann der Strahl seine Richtung ändern.",
+        "weiter": "Sammellinsen bündeln geeignete Strahlen"
+      },
+      {
+        "titel": "Brennpunkt und Brennweite",
+        "kurz": "Parallelstrahlen treffen sich im Brennpunkt",
+        "erklaerung": "Die Brennweite ist der Abstand zwischen Linsenmitte und Brennpunkt. Sie bestimmt, wie die Sammellinse Strahlen bündelt.",
+        "weiter": "führt zur Bildentstehung"
+      },
+      {
+        "titel": "Bildentstehung",
+        "kurz": "Hauptstrahlen schneiden sich oder laufen auseinander",
+        "erklaerung": "Schneiden sich die Strahlen hinter der Linse, entsteht ein reelles, umgekehrtes Bild. Bei einem Gegenstand innerhalb der Brennweite erscheint ein virtuelles, aufrechtes Bild.",
+        "weiter": "macht Bildart und Lage erkennbar"
+      },
+      {
+        "titel": "Beobachtung",
+        "kurz": "Schirmbild und Spiegelbild vergleichen",
+        "erklaerung": "Ein reelles Bild lässt sich auf einem Schirm auffangen. Ein virtuelles Bild erscheint hinter der Spiegelebene oder auf der Gegenstandsseite der Linse, ohne dort aufzufangen."
+      }
+    ]
+  },
+  "erde": {
+    "ziel": "Erkläre den Wechsel von Tag und Nacht mit der Erdrotation und beschreibe den Himmelsanblick von einem Beobachtungsort.",
+    "heft": [
+      [
+        "Erde als Beobachtungsort",
+        "Astronomische Beobachtungen werden von einem bestimmten Ort auf der Erde aus gemacht. Horizont, Himmelsrichtungen und lokale Sonnenzeit helfen, Beobachtungen zu beschreiben."
+      ],
+      [
+        "Tag und Nacht",
+        "Die Erde dreht sich in etwa 24 Stunden einmal um ihre Achse. Die der Sonne zugewandte Seite ist beleuchtet; auf der abgewandten Seite ist Nacht."
+      ],
+      [
+        "Scheinbare Sonnenbewegung",
+        "Durch die Drehung der Erde erscheint die Sonne im Tagesverlauf ungefähr im Osten aufzusteigen und im Westen unterzugehen. Die Erde dreht sich dabei von Westen nach Osten."
+      ],
+      [
+        "Modellgrenzen",
+        "Die Animation zeigt eine vereinfachte Tagundnachtgleiche und lokale Sonnenzeit. Reale Tageslängen und Auf- und Untergangszeiten hängen auch von Jahreszeit, geografischer Breite und Beobachtungsort ab."
+      ]
+    ],
+    "skizze": "Die beleuchtete und dunkle Erdhalbkugel sowie ein Beobachtungsort zeigen, warum dieser Ort während der Erdrotation abwechselnd Tag und Nacht erlebt.",
+    "animation": "Verschiebe den Beobachtungsort durch eine lokale Tageszeit. Vergleiche seine Lage auf der Tag- und Nachtseite der Erde.",
+    "modell": "erde",
+    "modellhinweis": "Vereinfachte Darstellung zur Tagundnachtgleiche. Die Animation verwendet lokale Sonnenzeit und zeigt weder Jahreszeiten noch die genaue Tageslänge an einem bestimmten Ort.",
+    "protokoll": [
+      "Wähle einen festen Beobachtungsort und notiere Uhrzeit sowie Himmelsrichtung. Blicke nicht direkt in die Sonne.",
+      "Beobachte den Schatten eines senkrechten Stabs zu mehreren Zeitpunkten und zeichne Richtung und Länge ein.",
+      "Ordne die Beobachtungen einer scheinbaren Sonnenbewegung zu und erkläre sie mithilfe der Erdrotation."
+    ],
+    "beispiel": {
+      "aufgabe": "Im vereinfachten Modell zur Tagundnachtgleiche ist es 6, 12 oder 18 Uhr lokale Sonnenzeit. Ordne Sonnenaufgang, höchste Sonnenstellung und Sonnenuntergang zu.",
+      "loesung": [
+        "Um 6 Uhr geht die Sonne im vereinfachten Modell ungefähr im Osten auf.",
+        "Um 12 Uhr erreicht sie ungefähr ihre höchste Stellung am Beobachtungstag.",
+        "Um 18 Uhr geht sie ungefähr im Westen unter. Das sind Näherungen für lokale Sonnenzeit und Tagundnachtgleiche."
+      ]
+    },
+    "diagramm": [
+      {
+        "titel": "Beobachtungsort",
+        "kurz": "auf der Erde festgelegt",
+        "erklaerung": "Horizont, geografische Breite und Himmelsrichtungen gehören zur Beschreibung eines Himmelsanblicks.",
+        "weiter": "wird von der Sonne beleuchtet oder liegt im Schatten"
+      },
+      {
+        "titel": "Sonnenlicht",
+        "kurz": "beleuchtet eine Erdhalbkugel",
+        "erklaerung": "Die Sonne beleuchtet stets eine Seite der kugelförmigen Erde. Die Grenze zwischen Tag und Nacht wandert nicht durch eine Bewegung der Sonne um die Erde.",
+        "weiter": "macht Tag und Nacht sichtbar"
+      },
+      {
+        "titel": "Erdrotation",
+        "kurz": "Drehung von Westen nach Osten",
+        "erklaerung": "Die Erde dreht sich in etwa 24 Stunden einmal um ihre Achse. Der Beobachtungsort bewegt sich dadurch abwechselnd auf die Tag- und Nachtseite.",
+        "weiter": "verändert den lokalen Himmelsanblick"
+      },
+      {
+        "titel": "Scheinbare Himmelsbewegung",
+        "kurz": "Sonne erscheint im Osten und Westen",
+        "erklaerung": "Von der rotierenden Erde aus scheint die Sonne täglich über den Himmel zu wandern. Das ist eine Folge der Erdrotation.",
+        "weiter": "wird mit Ort und Zeit dokumentiert"
+      },
+      {
+        "titel": "Beobachtung",
+        "kurz": "Himmelsrichtung und lokale Zeit notieren",
+        "erklaerung": "Vergleichbare Beobachtungen brauchen einen festen Ort, eine Zeitangabe und klare Bezugsrichtungen."
+      }
+    ]
+  },
+  "raumfahrt": {
+    "ziel": "Erkläre, warum Raketen auch im Weltraum Schub erzeugen und Satelliten durch ihre Seitwärtsbewegung auf einer Umlaufbahn bleiben.",
+    "heft": [
+      [
+        "Rückstoßprinzip",
+        "Eine Rakete beschleunigt ausgestoßene Gase nach hinten. Die Gase üben eine gleich große entgegengesetzte Kraft auf die Rakete aus und beschleunigen sie nach vorn. Dafür braucht die Rakete keine Luft als Widerstand."
+      ],
+      [
+        "Gravitation im Weltraum",
+        "Auch ein Satellit im Erdorbit wird von der Erde angezogen. Die Gravitation lenkt seine Bewegung ständig zur Erde hin."
+      ],
+      [
+        "Umlaufbahn",
+        "Ein Satellit besitzt zugleich eine große Seitwärtsgeschwindigkeit. Er fällt deshalb fortwährend zur Erde, verfehlt sie aber immer wieder. So entsteht eine Umlaufbahn. Eine Umlaufbahn bedeutet nicht Schwerelosigkeit ohne Gravitation."
+      ],
+      [
+        "Modell und Wirklichkeit",
+        "Die Animation zeigt eine vereinfachte Bahn mit Erdgravitation. Start, Antrieb, Luftwiderstand und die Größenverhältnisse sind nicht maßstabsgetreu."
+      ]
+    ],
+    "skizze": "Ein Satellit bewegt sich seitwärts, während die Gravitationskraft stets zum Erdmittelpunkt zeigt. Seine Bahn krümmt sich um die Erde.",
+    "animation": "Verändere die Startgeschwindigkeit im Verhältnis zur Kreisbahngeschwindigkeit. Beobachte, ob die Bahn die Erde schneidet oder sie umschließt.",
+    "modell": "raumfahrt",
+    "modellhinweis": "Das Modell rechnet eine vereinfachte Bewegung unter Erdgravitation. Es zeigt keine Atmosphäre, keinen Raketenantrieb und keine maßstabsgetreuen Entfernungen.",
+    "protokoll": [
+      "Stelle in der Animation mehrere Startgeschwindigkeiten ein und untersuche jeweils einen vollständigen Ablauf.",
+      "Zeichne die Bahn und markiere an zwei Positionen die Richtung der Gravitationskraft.",
+      "Erkläre, weshalb ein Satellit ständig fällt und dennoch die Erde umkreist."
+    ],
+    "beispiel": {
+      "aufgabe": "Ein Satellit bewegt sich auf einer Umlaufbahn um die Erde. Erkläre, welche Kraft seine Bahn krümmt und warum er nicht sofort auf die Erdoberfläche fällt.",
+      "loesung": [
+        "Die Gravitationskraft der Erde zieht den Satelliten zum Erdmittelpunkt und krümmt seine Bahn.",
+        "Der Satellit besitzt gleichzeitig eine große Seitwärtsgeschwindigkeit. Während er fällt, bewegt er sich weit genug seitwärts, sodass er die gekrümmte Erdoberfläche verfehlt.",
+        "Die Bahn ist ein fortdauernder freier Fall um die Erde; die Gravitation ist weiterhin vorhanden."
+      ]
+    },
+    "diagramm": [
+      {
+        "titel": "Raketenantrieb",
+        "kurz": "Gase werden nach hinten ausgestoßen",
+        "erklaerung": "Die Rakete übt eine Kraft auf die Gase aus. Die Gegenkraft beschleunigt die Rakete nach vorn; dafür ist keine Luft nötig.",
+        "weiter": "bringt die Rakete zunächst in Bewegung"
+      },
+      {
+        "titel": "Seitwärtsbewegung",
+        "kurz": "Satellit besitzt eine hohe Geschwindigkeit",
+        "erklaerung": "Nach dem Abschalten des Antriebs bewegt sich ein Satellit weiter. Seine Bewegung würde ohne Kraft geradlinig weitergehen.",
+        "weiter": "wird durch die Erdgravitation gekrümmt"
+      },
+      {
+        "titel": "Erdgravitation",
+        "kurz": "Kraft zeigt zum Erdmittelpunkt",
+        "erklaerung": "Die Erde zieht den Satelliten an. Dadurch ändert sich ständig die Richtung seiner Geschwindigkeit.",
+        "weiter": "führt zu einer gekrümmten Bahn"
+      },
+      {
+        "titel": "Umlaufbahn",
+        "kurz": "ständiger freier Fall um die Erde",
+        "erklaerung": "Der Satellit fällt zur Erde und verfehlt sie wegen seiner Seitwärtsbewegung immer wieder.",
+        "weiter": "hängt von der Startgeschwindigkeit ab"
+      },
+      {
+        "titel": "Bahnbeobachtung",
+        "kurz": "Geschwindigkeit und Richtung vergleichen",
+        "erklaerung": "Ein Bahnmodell zeigt, wie sich die Bewegung unter Gravitation verändert. Reale Bahnen hängen auch von weiteren Einflüssen ab."
+      }
+    ]
+  },
+  "mechanische-energie": {
+    "ziel": "Berechne Arbeit und mechanische Energie in einfachen Situationen und erkläre Energieerhaltung, Energieübertragung und Wirkungsgrad.",
+    "heft": [
+      [
+        "Arbeit überträgt Energie",
+        "Wirkt eine konstante Kraft parallel zur Bewegung über die Strecke s, verrichtet sie die Arbeit W = F · s. Arbeit und Energie werden in Joule (J) angegeben; 1 J = 1 N · m."
+      ],
+      [
+        "Mechanische Energie",
+        "Lageenergie im Schwerefeld: Eₚ = m · g · h. Bewegungsenergie: Eₖ = ½ · m · v². Die mechanische Energie ist Eₘₑcₕ = Eₚ + Eₖ."
+      ],
+      [
+        "Energieerhaltung und Entwertung",
+        "In einem abgeschlossenen System bleibt die Gesamtenergie erhalten. Durch Reibung wird ein Teil mechanischer Energie in innere Energie, Schall oder andere Energieformen übertragen. Energie wird nicht vernichtet."
+      ],
+      [
+        "Leistung und Wirkungsgrad",
+        "Leistung beschreibt übertragene Arbeit pro Zeit: P = W / t, Einheit Watt (W). Der Wirkungsgrad ist η = nutzbare Energie / zugeführte Energie; als Prozentwert multipliziert man mit 100 %."
+      ]
+    ],
+    "skizze": "Ein Wagen rollt eine Rampe hinab. Während seine Lageenergie abnimmt, steigt seine Bewegungsenergie; Reibung überträgt einen Teil der Energie in Wärme.",
+    "animation": "Verändere den Anteil der Energie, der im Modell durch Reibung in Wärme übergeht. Beobachte die drei Energiebalken während der Abfahrt.",
+    "modell": "mechanische-energie",
+    "modellhinweis": "Das Modell bilanziert Energieanteile in Prozent. Es ist keine Messung eines realen Wagens; die Reibungsverluste sind einstellbar und die Summe bleibt definitionsgemäß 100 %.",
+    "protokoll": [
+      "Miss Masse und Starthöhe eines Wagens auf einer Rampe. Notiere, welche Energieformen am Start vorliegen.",
+      "Lass den Wagen ohne zusätzlichen Schubs los und beobachte Bewegung, Geräusch und gegebenenfalls eine Temperaturänderung am Versuchsaufbau.",
+      "Erkläre, wohin die Lageenergie übertragen wird. Benenne Messgrößen und Einflüsse, die einen Zahlenvergleich begrenzen."
+    ],
+    "beispiel": {
+      "aufgabe": "Eine Person hebt einen Rucksack der Masse 2,0 kg um 3,0 m an. Verwende g ≈ 10 N/kg. Berechne die verrichtete Arbeit und die mittlere Leistung, wenn der Vorgang 2,0 s dauert.",
+      "loesung": [
+        "Die Gewichtskraft beträgt F_G = m · g = 2,0 kg · 10 N/kg = 20 N.",
+        "Die Hubarbeit ist W = F · s = 20 N · 3,0 m = 60 J. Das entspricht dem Zuwachs an Lageenergie.",
+        "P = W / t = 60 J / 2,0 s = 30 W."
+      ]
+    },
+    "diagramm": [
+      {
+        "titel": "Kraft und Bewegung",
+        "kurz": "Kraft wirkt entlang einer Strecke",
+        "erklaerung": "Wirkt eine Kraft parallel zur Bewegungsrichtung, überträgt sie bei einer Verschiebung Energie.",
+        "weiter": "wird als Arbeit beschrieben"
+      },
+      {
+        "titel": "Arbeit",
+        "kurz": "W = F · s",
+        "erklaerung": "Die verrichtete Arbeit wird in Joule angegeben und entspricht einer übertragenen Energiemenge.",
+        "weiter": "ändert Energieformen oder Energiespeicher"
+      },
+      {
+        "titel": "Mechanische Energie",
+        "kurz": "Lageenergie und Bewegungsenergie",
+        "erklaerung": "Höhe und Geschwindigkeit beschreiben unterschiedliche mechanische Energiespeicher: Eₚ = mgh und Eₖ = ½mv².",
+        "weiter": "wird zwischen Formen übertragen"
+      },
+      {
+        "titel": "Energieerhaltung",
+        "kurz": "Gesamtenergie bleibt erhalten",
+        "erklaerung": "In einem abgeschlossenen System bleibt die Gesamtenergie erhalten. Reibung überträgt mechanische Energie unter anderem in innere Energie.",
+        "weiter": "Leistung beschreibt die Übertragungsrate"
+      },
+      {
+        "titel": "Leistung und Wirkungsgrad",
+        "kurz": "P = W/t; η = nutzbar/zugeführt",
+        "erklaerung": "Leistung gibt Energieübertragung pro Zeit an. Der Wirkungsgrad vergleicht nutzbare und zugeführte Energie."
+      }
+    ]
+  },
+  "kraft": {
+    "ziel": "Beschreibe Kraftwirkungen, stelle Kräfte maßstäblich mit Kraftpfeilen dar und bestimme Gewichtskraft und resultierende Kraft in einfachen Situationen.",
+    "heft": [
+      [
+        "Kraftwirkungen",
+        "Kräfte entstehen durch Wechselwirkungen. Sie können einen Körper verformen, schneller oder langsamer machen oder seine Bewegungsrichtung ändern. Eine Kraft kann auch wirken, wenn sich der Körper gerade nicht bewegt."
+      ],
+      [
+        "Kraft und Einheit",
+        "Das Formelzeichen der Kraft ist F. Die Einheit ist Newton (N). Kräfte werden mit einem Federkraftmesser gemessen. Lies den Wert an der Skala ab und notiere immer die Einheit."
+      ],
+      [
+        "Kraftpfeile",
+        "Ein Kraftpfeil zeigt Angriffspunkt, Richtung und Betrag einer Kraft. Die Pfeillänge stellt den Betrag mit einem Maßstab dar, zum Beispiel 1 cm Pfeillänge = 2 N. Beschrifte den Pfeil mit dem Kraftnamen oder Formelzeichen."
+      ],
+      [
+        "Gewichtskraft",
+        "Die Erde zieht Körper an. Diese Kraft heißt Gewichtskraft F_G. Für einfache Rechnungen nahe der Erdoberfläche verwenden wir g ≈ 10 N/kg: F_G = m · g. Die Masse m wird in kg, die Gewichtskraft in N angegeben."
+      ],
+      [
+        "Kräfte auf einer Linie",
+        "Zeigen Kräfte auf derselben Wirkungslinie in die gleiche Richtung, werden ihre Beträge addiert. Zeigen sie entgegengesetzt, werden die Beträge subtrahiert; die resultierende Kraft zeigt in Richtung der größeren Kraft. Eine resultierende Kraft beschreibt die Bewegungsänderung. Sie muss nicht in die momentane Bewegungsrichtung zeigen."
+      ],
+      [
+        "Federkraft und Hookesches Gesetz",
+        "Im elastischen Bereich wächst die Verlängerung s einer Feder proportional zur Zugkraft F. Es gilt F = D · s. D ist die Federkonstante. Bei einer Feder mit D = 2 N/cm erzeugt eine Verlängerung um 3 cm die Kraft 6 N."
+      ],
+      [
+        "Reibung",
+        "Reibung wirkt einer Relativbewegung oder ihrer Entstehung entgegen. Sie kann nützlich sein, etwa beim Gehen oder Bremsen, und störend, etwa wenn sich Maschinenteile erwärmen."
+      ],
+      [
+        "Kraft und Druck",
+        "Wirkt eine Kraft auf eine Kontaktfläche, entsteht Druck. Bei gleicher Kraft ist der Druck auf einer kleineren Fläche größer. Druck ist eine eigene physikalische Größe und wird im Themengebiet „Druck und Auftrieb“ ausführlicher behandelt."
+      ]
+    ],
+    "skizze": "Zwei waagerechte Kräfte greifen an einem Wagen an. Kraftpfeile zeigen Betrag und Richtung; darunter ist die resultierende Kraft mit derselben Maßstabslänge dargestellt.",
+    "animation": "Stelle die Stärke von F₂ ein, wähle gleiche oder entgegengesetzte Richtung und verfolge, wie sich die resultierende Kraft beim Anwachsen von 0 N auf den gewählten Wert verändert.",
+    "modell": "kraft",
+    "modellhinweis": "Die Pfeile sind für die Lesbarkeit parallel versetzt gezeichnet; sie stehen für Kräfte entlang derselben horizontalen Wirkungslinie am Wagen. F₁ ist fest 6 N. Während der Animation wächst F₂ von 0 N bis zum eingestellten Wert. Das Modell zeigt nur die Kraftzusammensetzung und berechnet keine Bewegung.",
+    "protokoll": [
+      "Prüfe den Nullpunkt und den Messbereich eines Federkraftmessers. Hänge nacheinander bekannte Massen an und notiere die angezeigte Gewichtskraft. Verwende für die Rechnung g ≈ 10 N/kg.",
+      "Miss die Verlängerung einer Feder bei mindestens vier verschiedenen Zugkräften. Überschreite den elastischen Bereich nicht.",
+      "Trage Kraft und Verlängerung in eine Tabelle ein. Beschreibe den Zusammenhang und prüfe, ob die Verlängerung im untersuchten Bereich proportional zur Kraft ist.",
+      "Zeichne für eine Situation mit zwei Kräften auf einer Linie die Kraftpfeile und bestimme Betrag und Richtung der resultierenden Kraft."
+    ],
+    "beispiel": {
+      "aufgabe": "Ein Wagen wird waagerecht mit 12 N nach links und 7 N nach rechts gezogen. Bestimme Betrag und Richtung der resultierenden Kraft. Beschreibe, was das über die Bewegungsänderung aussagt.",
+      "loesung": [
+        "Die Kräfte wirken auf derselben Wirkungslinie, aber in entgegengesetzte Richtungen.",
+        "Der Betrag der resultierenden Kraft ist 12 N − 7 N = 5 N.",
+        "Die größere Kraft zeigt nach links. Also wirkt F_ges = 5 N nach links.",
+        "Die resultierende Kraft beschreibt die Bewegungsänderung nach links. Bewegt sich der Wagen bereits nach rechts, wird er dadurch zunächst langsamer; er muss nicht sofort nach links fahren."
+      ]
+    },
+    "diagramm": [
+      {
+        "titel": "Wechselwirkung",
+        "kurz": "Körper üben Kräfte aufeinander aus",
+        "erklaerung": "Eine Kraft beschreibt eine Wechselwirkung. Man gibt an, welcher Körper auf welchen anderen Körper wirkt.",
+        "weiter": "kann eine Bewegung oder Form verändern"
+      },
+      {
+        "titel": "Kraftwirkung",
+        "kurz": "Verformen oder Bewegung ändern",
+        "erklaerung": "Kräfte können Körper verformen sowie Geschwindigkeit oder Bewegungsrichtung ändern. Auch ein ruhender Körper kann Kräfte erfahren.",
+        "weiter": "wird durch Betrag und Richtung beschrieben"
+      },
+      {
+        "titel": "Kraftpfeil",
+        "kurz": "Angriffspunkt, Richtung und Betrag",
+        "erklaerung": "Der Pfeil beginnt am Angriffspunkt. Seine Richtung und maßstäbliche Länge stellen die Kraft dar; die Beschriftung nennt Kraftname und Einheit.",
+        "weiter": "wird mit einem Kraftmesser messbar"
+      },
+      {
+        "titel": "Messen",
+        "kurz": "Federkraftmesser und Einheit Newton",
+        "erklaerung": "Ein Federkraftmesser zeigt eine Kraft in Newton an. Nullpunkt, Messbereich und Ablesung beeinflussen den Messwert.",
+        "weiter": "bestimmt zum Beispiel die Gewichtskraft"
+      },
+      {
+        "titel": "Gewichtskraft",
+        "kurz": "F_G = m · g",
+        "erklaerung": "Die Gewichtskraft ist die Anziehungskraft der Erde auf einen Körper. Mit g ≈ 10 N/kg lässt sich aus der Masse näherungsweise F_G berechnen.",
+        "weiter": "kann mit anderen Kräften zusammenwirken"
+      },
+      {
+        "titel": "Resultierende Kraft",
+        "kurz": "Kräfte auf einer Wirkungslinie addieren oder subtrahieren",
+        "erklaerung": "Gleichgerichtete Kräfte werden addiert. Entgegengesetzte Kräfte werden subtrahiert; die Richtung der größeren Kraft bleibt. Die resultierende Kraft verändert die Bewegung.",
+        "weiter": "wird durch Reibung und Federkräfte ergänzt"
+      },
+      {
+        "titel": "Feder, Reibung und Druck",
+        "kurz": "Kräfte zeigen sich in Verformung und Kontakt",
+        "erklaerung": "Im elastischen Bereich gilt für eine Feder F = D · s. Reibung wirkt einer Relativbewegung entgegen. Auf einer kleineren Kontaktfläche erzeugt dieselbe Kraft einen größeren Druck."
+      }
+    ]
+  }
+}
