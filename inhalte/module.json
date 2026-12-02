@@ -1,60 +1,86 @@
 {
   "dichte": {
-    "ziel": "Bestimme die Dichte eines Körpers aus Masse und Volumen.",
+    "ziel": "Erkläre die Dichte als Verhältnis von Masse und Volumen, berechne sie und bestimme sie experimentell.",
     "heft": [
       [
-        "Was ist Dichte?",
-        "Die Dichte gibt an, wie viel Masse in einem bestimmten Volumen steckt. Für einen homogenen Körper ist sie eine Stoffeigenschaft."
+        "Masse und Volumen",
+        "Die Masse m gibt an, wie viel Materie ein Körper besitzt; sie wird zum Beispiel mit einer Waage gemessen. Das Volumen V gibt an, wie viel Raum der Körper einnimmt. Für Rechnungen mit kleinen Körpern verwenden wir häufig g und cm³."
       ],
       [
-        "Formel und Einheit",
-        "ρ = m / V. Sind m in g und V in cm³ gegeben, erhältst du ρ in g/cm³. Es gilt 1 g/cm³ = 1000 kg/m³."
+        "Dichte",
+        "Die Dichte ρ beschreibt, wie viel Masse in einem bestimmten Volumen steckt. Sie ist der Quotient aus Masse und Volumen: ρ = m / V. Eine größere Masse allein bedeutet nicht automatisch eine größere Dichte: Entscheidend ist immer auch das Volumen."
+      ],
+      [
+        "Formeln und Einheiten",
+        "ρ = m / V, m = ρ · V und V = m / ρ. Aus m in g und V in cm³ folgt ρ in g/cm³. Im SI gilt kg/m³. Es gilt: 1 cm³ = 1 mL, 1 dm³ = 1 L und 1 g/cm³ = 1000 kg/m³."
+      ],
+      [
+        "Volumen bestimmen",
+        "Bei einem Quader gilt V = Länge · Breite · Höhe. Bei einem unregelmäßigen Körper kann man das Volumen mit Wasserverdrängung bestimmen: V_Körper = V_nachher − V_vorher. Der Körper muss vollständig eingetaucht sein; Luftblasen und Wasseraufnahme verfälschen das Ergebnis."
+      ],
+      [
+        "Masse und Volumen vergleichen",
+        "Bei gleicher Stoffart und gleichen Bedingungen bleibt das Verhältnis m/V gleich. Verdoppelt sich das Volumen, verdoppelt sich auch die Masse. Im m-V-Diagramm liegen solche Messpunkte näherungsweise auf einer Geraden durch den Ursprung; ihre Steigung entspricht der Dichte."
       ],
       [
         "Beispiel",
-        "Ein Körper hat m = 54 g und V = 20 cm³. Damit ist ρ = 2,7 g/cm³."
+        "Ein Quader hat m = 78 g und die Maße 2 cm × 3 cm × 5 cm. Zuerst berechnen wir V = 30 cm³. Dann ist ρ = 78 g / 30 cm³ = 2,6 g/cm³."
       ]
     ],
-    "skizze": "Der Würfel steht für das Volumen V. Die rote Zahl zeigt seine Masse m.",
-    "animation": "Verändere bei gleicher Dichte die Kantenlänge. Vergleiche, wie sich Volumen und Masse ändern.",
+    "skizze": "Zwei gleich große Würfel A und B haben je V = 8 cm³. A dient als Referenz mit ρ = 1,0 g/cm³ und m = 8 g. Bei B verändert der Regler die Dichte; Massebalken auf einer gemeinsamen Skala vergleichen die Massen.",
+    "animation": "Verändere die Dichte des Probekörpers B. Beide Körper behalten dasselbe Volumen. Beobachte, wie sich die Masse von B im Vergleich zu A verändert und nutze ρ = m / V.",
     "modell": "dichte",
+    "modellhinweis": "Beide Würfel stellen je ein festes Volumen von 8 cm³ dar. Für A gilt als Referenz ρ = 1,0 g/cm³ und damit m = 8 g. Der Regler verändert nur die Dichte von B; seine Masse wird mit m = ρ · V berechnet. Die Balken verwenden eine gemeinsame feste Skala bis 36 g. Das vereinfachte Modell lässt Temperaturänderungen und Volumenänderungen des Materials außer Betracht.",
     "protokoll": [
-      "Miss die drei Kanten eines Quaders und wiege ihn.",
-      "Notiere Länge, Breite, Höhe und Masse mit Einheit. Gib an, wie genau du ablesen konntest.",
-      "Berechne V = a · b · c und anschließend ρ. Vergleiche mit einem Tabellenwert und nenne mögliche Abweichungsursachen."
+      "Wähle einen kleinen, unregelmäßigen Festkörper, der sich nicht in Wasser löst und kein Wasser aufnimmt. Prüfe, ob er vollständig in den Messzylinder passt.",
+      "Bestimme die Masse m mit einer Waage. Lies das Volumen V_vorher des Wassers am unteren Rand des Meniskus ab.",
+      "Senke den Körper vorsichtig vollständig ins Wasser. Vermeide Luftblasen und lies V_nachher ab. Berechne V_Körper = V_nachher − V_vorher. Es gilt 1 mL = 1 cm³.",
+      "Berechne ρ = m / V_Körper und notiere alle Messwerte mit Einheiten. Wiederhole die Messung nach Möglichkeit.",
+      "Vergleiche deine Dichte mit einem geeigneten Tabellenwert. Nenne mindestens eine mögliche Fehlerquelle, zum Beispiel die Ablesegenauigkeit oder anhaftende Luftblasen."
     ],
     "diagramm": [
       {
         "titel": "Körper",
-        "kurz": "besitzt Masse und Volumen",
-        "erklaerung": "Masse m und Volumen V werden gemessen oder aus Messwerten bestimmt.",
-        "weiter": "werden zu einer Stoffkennzahl verknüpft"
+        "kurz": "besteht aus Stoff und besitzt Eigenschaften",
+        "erklaerung": "Ein Körper nimmt Raum ein und besitzt Masse. Bei einem homogenen Körper kann die Dichte als Kennzahl des Stoffes dienen.",
+        "weiter": "Masse und Volumen werden bestimmt"
       },
       {
-        "titel": "Messen",
-        "kurz": "Waage und Volumenbestimmung",
-        "erklaerung": "Masse und Volumen benötigen jeweils eine passende Einheit.",
-        "weiter": "ermöglicht die Quotientenbildung"
+        "titel": "Masse m",
+        "kurz": "mit einer Waage messen",
+        "erklaerung": "Die Masse gibt an, wie viel Materie ein Körper besitzt. Häufige Einheiten sind g und kg.",
+        "weiter": "wird zusammen mit dem Volumen ausgewertet"
       },
       {
-        "titel": "Dichte",
+        "titel": "Volumen V",
+        "kurz": "Rauminhalt des Körpers",
+        "erklaerung": "Das Volumen eines Quaders berechnet sich aus Länge · Breite · Höhe. Für unregelmäßige Körper kann Wasserverdrängung genutzt werden.",
+        "weiter": "wird zusammen mit der Masse ausgewertet"
+      },
+      {
+        "titel": "Dichte ρ",
         "kurz": "ρ = m / V",
-        "erklaerung": "Die Dichte gibt die Masse pro Volumen an. Bei gleichem Stoff bleibt sie für homogene Proben gleich.",
-        "weiter": "hilft Stoffe zu vergleichen"
+        "erklaerung": "Die Dichte ist Masse pro Volumen. Für Rechnungen müssen Masse und Volumen in passenden Einheiten eingesetzt werden.",
+        "weiter": "ermöglicht Berechnungen und Vergleiche"
       },
       {
-        "titel": "Vergleich",
-        "kurz": "gleiche Volumina gegenüberstellen",
-        "erklaerung": "Bei gleichem Volumen besitzt der Stoff mit der größeren Dichte die größere Masse."
+        "titel": "Masse-Volumen-Diagramm",
+        "kurz": "bei gleicher Dichte eine Gerade durch den Ursprung",
+        "erklaerung": "Für denselben Stoff und gleiche Bedingungen wächst die Masse proportional mit dem Volumen. Die Steigung im m-V-Diagramm entspricht ρ.",
+        "weiter": "zeigt die Dichte als Steigung"
+      },
+      {
+        "titel": "Vergleich und Experiment",
+        "kurz": "gleiche Volumina vergleichen oder ρ bestimmen",
+        "erklaerung": "Bei gleichem Volumen hat der Körper mit größerer Masse auch die größere Dichte. Experimentell wird m gemessen, V berechnet oder durch Wasserverdrängung bestimmt und anschließend ρ = m/V berechnet."
       }
     ],
-    "modellhinweis": "Vereinfachtes Modell eines homogenen Würfels mit konstanter Dichte; Masse und Volumen wachsen mit der dritten Potenz der Kantenlänge.",
     "beispiel": {
-      "aufgabe": "Ein Quader hat die Masse 120 g und das Volumen 40 cm³. Berechne seine Dichte.",
+      "aufgabe": "Ein Quader hat eine Masse von 78 g und die Kantenlängen 2 cm, 3 cm und 5 cm. Berechne sein Volumen und seine Dichte.",
       "loesung": [
-        "ρ = m / V = 120 g / 40 cm³.",
-        "ρ = 3,0 g/cm³.",
-        "Die Einheit ergibt sich aus g geteilt durch cm³."
+        "Volumen berechnen: V = 2 cm · 3 cm · 5 cm = 30 cm³.",
+        "Dichte berechnen: ρ = m / V = 78 g / 30 cm³.",
+        "ρ = 2,6 g/cm³. Die Einheit entsteht aus g geteilt durch cm³."
       ]
     }
   },

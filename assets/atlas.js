@@ -173,23 +173,57 @@ function label(ctx, text, x, y, color = colors.ink) {
 
 const models = {
   dichte: {
-    label:'Kantenlänge in cm', min:1, max:6, step:.1, initial:3, frame:.55,
-    draw(ctx,w,h,t,a) {
-      const side = Math.min(h * .62, w * .56) * a / 6;
-      const x = w * .5 - side * .5, y = h * .45 - side * .5, d = side * .22;
-      ctx.fillStyle = colors.pale;
-      ctx.fillRect(x,y,side,side);
-      ctx.strokeStyle = colors.teal;
-      ctx.strokeRect(x,y,side,side);
-      line(ctx,x,y,x+d,y-d); line(ctx,x+d,y-d,x+side+d,y-d);
-      line(ctx,x+side+d,y-d,x+side+d,y+side-d);
-      line(ctx,x+side+d,y+side-d,x+side,y+side);
-      line(ctx,x+side,y,x+side+d,y-d);
-      label(ctx,`V = ${german(a ** 3)} cm³`, 18, h - 43);
-      label(ctx,`m = ${german(2.7 * a ** 3)} g`, 18, h - 19, colors.orange);
-      return `ρ = 2,7 g/cm³ · V = ${german(a ** 3)} cm³ · m = ${german(2.7 * a ** 3)} g`;
+    label:'Dichte des Probekörpers in g/cm³',min:.5,max:4.5,step:.1,initial:2.7,frame:1,
+    draw(ctx,w,h,phase,rho) {
+      const volume=8, referenceRho=1, referenceMass=referenceRho*volume, sampleMass=rho*volume;
+      const side=Math.min(96,w*.14,h*.25), depth=side*.2, xA=w*.28, xB=w*.72, y=h*.23;
+      const drawCube=(cx,frontY,front,top,sideColor)=>{
+        const x=cx-side/2;
+        ctx.beginPath();ctx.moveTo(x,frontY);ctx.lineTo(x+depth,frontY-depth);ctx.lineTo(x+side+depth,frontY-depth);ctx.lineTo(x+side,frontY);ctx.closePath();
+        ctx.fillStyle=top;ctx.fill();ctx.strokeStyle=colors.ink;ctx.lineWidth=1.5;ctx.stroke();
+        ctx.beginPath();ctx.moveTo(x+side,frontY);ctx.lineTo(x+side+depth,frontY-depth);ctx.lineTo(x+side+depth,frontY+side-depth);ctx.lineTo(x+side,frontY+side);ctx.closePath();
+        ctx.fillStyle=sideColor;ctx.fill();ctx.strokeStyle=colors.ink;ctx.stroke();
+        ctx.beginPath();ctx.rect(x,frontY,side,side);ctx.fillStyle=front;ctx.fill();ctx.strokeStyle=colors.ink;ctx.stroke();
+      };
+      const text=(value,x,y,color=colors.ink,font='15px system-ui')=>{ctx.fillStyle=color;ctx.font=font;ctx.fillText(value,x,y);};
+      const centered=(value,cx,y,color=colors.ink,font='15px system-ui')=>{ctx.fillStyle=color;ctx.font=font;ctx.fillText(value,cx-ctx.measureText(value).width/2,y);};
+
+      centered('Gleiches Volumen: V = 8 cm³',w/2,22,colors.ink,'bold 16px system-ui');
+      const cubeLabelY=Math.max(43,y-depth-13);
+      centered('A · Referenz',xA,cubeLabelY,colors.blue,'14px system-ui');
+      centered('B · Probe',xB,cubeLabelY,colors.orange,'14px system-ui');
+      drawCube(xA,y,'#b9d8e9','#dceaf2','#8db4cc');
+      drawCube(xB,y,'#f1d2b1','#f8e6d3','#dda66f');
+
+      const valueY=y+side+depth+17;
+      centered('ρ = 1,0 g/cm³',xA,valueY,colors.blue,'13px system-ui');
+      centered(`ρ = ${german(rho,1)} g/cm³`,xB,valueY,colors.orange,'13px system-ui');
+      centered(`m = ${german(referenceMass,1)} g`,xA,valueY+19,colors.ink,'13px system-ui');
+      centered(`m = ${german(sampleMass,1)} g`,xB,valueY+19,colors.ink,'13px system-ui');
+
+      const chartTitleY=Math.max(h*.68,y+side+depth+62);
+      centered('Massenvergleich · Balkenlänge ∝ m',w/2,chartTitleY,colors.ink,'12px system-ui');
+      const chartW=Math.min(w*.62,600), chartX=(w-chartW)/2, barY=chartTitleY+12, barH=9;
+      const maxMass=36, scale=chartW/maxMass;
+      text('A',chartX-17,barY+8,colors.blue,'12px system-ui');
+      text('B',chartX-17,barY+21+barH,colors.orange,'12px system-ui');
+      for(const [yy,mass,color] of [[barY,referenceMass,colors.blue],[barY+21,sampleMass,colors.orange]]){
+        ctx.fillStyle='#e7efec';ctx.fillRect(chartX,yy,chartW,barH);
+        ctx.fillStyle=color;ctx.fillRect(chartX,yy,chartW*mass/maxMass,barH);
+      }
+      const axisY=barY+34;
+      line(ctx,chartX,axisY,chartX+chartW,axisY,colors.ink);
+      ctx.font='10px system-ui';ctx.fillStyle=colors.muted;
+      for(const tick of [0,10,20,30,36]){
+        const tx=chartX+chartW*tick/maxMass;
+        line(ctx,tx,axisY-3,tx,axisY+3,colors.ink);
+        const labelText=tick===36?'36 g':String(tick);
+        ctx.fillText(labelText,tx-ctx.measureText(labelText).width/2,axisY+13);
+      }
+      centered('ρ = m / V',w/2,h-7,colors.teal,'bold 14px system-ui');
+      return `Beide Körper haben V = 8 cm³. A: ρ = 1,0 g/cm³, m = 8,0 g. B: ρ = ${german(rho,1)} g/cm³, m = ${german(sampleMass,1)} g. Bei gleichem Volumen bedeutet größere Dichte größere Masse.`;
     },
-    animate: p => 1 + 5 * p
+    animate:p=>.5+4*p
   },
   kraft: {
     label:'Stärke von F₂ am Ende der Animation in N',min:0,max:10,step:.1,initial:4,frame:1,

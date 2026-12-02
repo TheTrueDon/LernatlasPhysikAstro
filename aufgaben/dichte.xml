@@ -1,18 +1,54 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <aufgabenpool thema="dichte" titel="Masse, Volumen und Dichte" version="1">
   <aufgabe id="dichte-01" typ="auswahl" niveau="basis">
-    <frage>Zwei Körper haben gleiches Volumen. Welcher hat die höhere Dichte?</frage>
-    <option richtig="ja">Der Körper mit größerer Masse.</option>
-    <option richtig="nein">Der Körper mit kleinerer Masse.</option>
-    <loesung>Bei gleichem Volumen steigt der Quotient m/V mit der Masse.</loesung>
+    <frage>Zwei Körper haben dasselbe Volumen. Körper A hat die Masse 20 g, Körper B die Masse 35 g. Welcher Körper hat die größere Dichte?</frage>
+    <hinweis>Vergleiche ρ = m/V. Bei gleichem Volumen entscheidet die Masse.</hinweis>
+    <option richtig="ja">Körper B.</option>
+    <option richtig="nein">Körper A.</option>
+    <option richtig="nein">Beide haben dieselbe Dichte.</option>
+    <loesung>Bei gleichem Volumen ist der Quotient m/V für Körper B größer, weil seine Masse größer ist. Also hat B die größere Dichte.</loesung>
   </aufgabe>
-  <aufgabe id="dichte-02" typ="zahl" niveau="standard">
-    <frage>Ein Körper hat die Masse 54 g und das Volumen 20 cm³. Berechne die Dichte.</frage>
+  <aufgabe id="dichte-02" typ="zahl" niveau="basis">
+    <frage>Ein Körper hat die Masse 54 g und das Volumen 20 cm³. Berechne seine Dichte in g/cm³.</frage>
+    <hinweis>Setze in ρ = m/V ein und teile die Masse durch das Volumen.</hinweis>
     <ergebnis wert="2.7" toleranz="0.02" einheit="g/cm³" />
     <loesung>ρ = 54 g / 20 cm³ = 2,7 g/cm³.</loesung>
   </aufgabe>
-  <aufgabe id="dichte-03" typ="freitext" niveau="vertiefung">
-    <frage>Ein Quader wird bei gleicher Dichte in allen drei Dimensionen doppelt so groß. Wie ändert sich die Masse?</frage>
-    <loesung>Das Volumen verachtfacht sich (2 · 2 · 2). Wegen m = ρ · V verachtfacht sich auch die Masse.</loesung>
+  <aufgabe id="dichte-03" typ="zahl" niveau="standard">
+    <frage>Ein Material hat die Dichte 1,2 g/cm³. Welche Masse haben 50 cm³ davon?</frage>
+    <hinweis>Stelle ρ = m/V nach m um: m = ρ · V.</hinweis>
+    <ergebnis wert="60" toleranz="0.1" einheit="g" />
+    <loesung>m = ρ · V = 1,2 g/cm³ · 50 cm³ = 60 g. Die cm³ kürzen sich heraus.</loesung>
+  </aufgabe>
+  <aufgabe id="dichte-04" typ="zahl" niveau="standard">
+    <frage>Ein unregelmäßiger Stein hat die Masse 30 g. Im Messzylinder steigt der Wasserstand von 40 mL auf 55 mL. Bestimme die Dichte des Steins in g/cm³.</frage>
+    <hinweis>Die Volumenänderung des Wassers ist das Volumen des vollständig eingetauchten Steins. 1 mL = 1 cm³.</hinweis>
+    <ergebnis wert="2" toleranz="0.05" einheit="g/cm³" />
+    <loesung>V = 55 mL − 40 mL = 15 mL = 15 cm³. Dann ist ρ = 30 g / 15 cm³ = 2,0 g/cm³.</loesung>
+  </aufgabe>
+  <aufgabe id="dichte-05" typ="zahl" niveau="standard">
+    <frage>Ein Quader hat die Masse 54 g und die Maße 2 cm × 3 cm × 5 cm. Berechne seine Dichte in g/cm³.</frage>
+    <hinweis>Berechne zuerst das Volumen des Quaders mit V = Länge · Breite · Höhe.</hinweis>
+    <ergebnis wert="1.8" toleranz="0.02" einheit="g/cm³" />
+    <loesung>V = 2 cm · 3 cm · 5 cm = 30 cm³. ρ = 54 g / 30 cm³ = 1,8 g/cm³.</loesung>
+  </aufgabe>
+  <aufgabe id="dichte-06" typ="zahl" niveau="vertiefung">
+    <frage>Wandle 0,8 g/cm³ in kg/m³ um.</frage>
+    <hinweis>1 g/cm³ entspricht 1000 kg/m³. Multipliziere also mit 1000.</hinweis>
+    <ergebnis wert="800" toleranz="1" einheit="kg/m³" />
+    <loesung>0,8 g/cm³ = 0,8 · 1000 kg/m³ = 800 kg/m³.</loesung>
+  </aufgabe>
+  <aufgabe id="dichte-07" typ="freitext" niveau="standard">
+    <frage>Für denselben Stoff werden die Messpaare (V; m) = (10 cm³; 27 g), (20 cm³; 54 g) und (30 cm³; 81 g) aufgenommen. Beschreibe den Zusammenhang zwischen m und V und gib die Dichte an.</frage>
+    <hinweis>Berechne für jedes Messpaar m/V. Gleiche Quotienten bedeuten gleiche Dichte und eine proportionale Zuordnung.</hinweis>
+    <loesung>Die Masse wächst proportional mit dem Volumen; im m-V-Diagramm liegen die Punkte auf einer Geraden durch den Ursprung. Für jedes Messpaar gilt ρ = m/V = 2,7 g/cm³. Diese Dichte ist die Steigung der Geraden.</loesung>
+  </aufgabe>
+  <aufgabe id="dichte-08" typ="auswahl" niveau="basis">
+    <frage>Zwei Körper haben dieselbe Masse. Körper A nimmt 20 cm³ ein, Körper B 35 cm³. Welcher Körper hat die größere Dichte?</frage>
+    <hinweis>Bei gleicher Masse gilt: Je kleiner das Volumen, desto größer ist der Quotient m/V.</hinweis>
+    <option richtig="ja">Körper A.</option>
+    <option richtig="nein">Körper B.</option>
+    <option richtig="nein">Beide haben dieselbe Dichte.</option>
+    <loesung>Beide Massen sind gleich. Das kleinere Volumen von A ergibt den größeren Quotienten m/V. Daher hat A die größere Dichte.</loesung>
   </aufgabe>
 </aufgabenpool>
